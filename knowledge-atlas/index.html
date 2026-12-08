@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#050c14">
-<title>设计知识蒸馏工作台 · KNOWLEDGE DISTILLATION</title>
+<title>孟菲斯设计知识蒸馏工作台 · MEMPHIS KNOWLEDGE DISTILLATION</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23071423'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%2324e6b0'/%3E%3Ccircle cx='7' cy='9' r='1.8' fill='%235db8ff'/%3E%3Ccircle cx='25' cy='8' r='1.8' fill='%23c98bff'/%3E%3Ccircle cx='24' cy='25' r='1.8' fill='%23ffb454'/%3E%3Cpath d='M16 16L7 9M16 16L25 8M16 16L24 25' stroke='%232a6b60' stroke-width='1'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,7 +15,7 @@
   <header class="hdr">
     <div class="brand">
       <div class="brand-mark">KD</div>
-      <span class="brand-txt"><b>设计知识蒸馏工作台</b><small>KNOWLEDGE DISTILLATION · V1.0</small></span>
+      <span class="brand-txt"><b>孟菲斯设计知识蒸馏工作台</b><small>MEMPHIS DESIGN · KNOWLEDGE DISTILLATION · V2.0</small></span>
     </div>
     <nav class="nav" id="nav">
       <button class="nav-tab on" data-view="overview">总览<small>OVERVIEW</small></button>
@@ -27,7 +27,7 @@
       <button class="nav-tab" data-view="method">标准与门槛<small>METHOD</small></button>
     </nav>
     <div class="hdr-right">
-      <span class="hud"><i class="dotg"></i><b id="hudKu">71</b> KU <em>·</em> <b id="hudRel">81</b> REL</span>
+      <span class="hud"><i class="dotg"></i><b id="hudKu">51</b> KU <em>·</em> <b id="hudRel">63</b> REL</span>
       <button class="btn icon" id="btnHelp" title="使用说明">?</button>
     </div>
   </header>
@@ -39,13 +39,13 @@
     <section class="view on" id="view-overview">
       <div class="page">
         <div class="eyebrow accent">HUMANITIES KNOWLEDGE DISTILLATION SYSTEM</div>
-        <h1 class="hero">把 <span id="ovSrc">46</span> 篇文献，读成一张<br><span class="grad">可追溯的知识网络</span></h1>
-        <p class="lead">以 GitHub 仓库 <b>Qingyuan330/design</b> 的文献 Markdown 为来源，遵循《知识蒸馏系统搭建手册》：<b>Agent 做语义</b>（分类、准入、建卡、证据、判断、发现），<b>脚本做机械</b>（校验、索引、统计、图谱）。知识元之间连关系，关系再涌现主题结构。</p>
+        <h1 class="hero">把 <span id="ovSrc">25</span> 篇文献，读成一张<br><span class="grad">可追溯的知识网络</span></h1>
+        <p class="lead">以 GitHub 仓库 <b>Qingyuan330/design</b> 中「孟菲斯设计」专题的文献 Markdown 为唯一来源，遵循《知识蒸馏系统搭建手册》：<b>Agent 做语义</b>（分类、准入、建卡、证据、判断、发现），<b>脚本做机械</b>（校验、索引、统计、图谱）。知识元之间连关系，关系再涌现主题结构。本工作台仅收录孟菲斯设计专题，不含任何其他专题内容。</p>
         <div class="chips">
-          <span class="chip">来源 <b id="chipSrc">46</b> 篇</span>
-          <span class="chip">知识元 <b id="chipKu">71</b> 个</span>
-          <span class="chip">关系 <b id="chipRel">81</b> 条</span>
-          <span class="chip">年份跨度 <b id="chipYear">2013—2026</b></span>
+          <span class="chip">来源 <b id="chipSrc">25</b> 篇</span>
+          <span class="chip">知识元 <b id="chipKu">51</b> 个</span>
+          <span class="chip">关系 <b id="chipRel">63</b> 条</span>
+          <span class="chip">年份跨度 <b id="chipYear">2013—2025</b></span>
           <span class="chip chip-g">门槛 <b>机械校验</b></span>
         </div>
 
@@ -57,7 +57,7 @@
         </div>
         <div class="pipe-grid" id="pipeGrid"></div>
 
-        <div class="sec-head"><h2>两大问题域 <span>DOMAINS</span></h2></div>
+        <div class="sec-head"><h2>专题问题域 <span>DOMAIN</span></h2></div>
         <div class="domain-grid" id="domainGrid"></div>
       </div>
     </section>
@@ -66,14 +66,13 @@
     <section class="view" id="view-graph">
       <div class="graph-bar">
         <div class="gb-left">
-          <span class="gb-stat">节点 <b id="gNode">71</b></span>
-          <span class="gb-stat">关系 <b id="gRel">81</b></span>
+          <span class="gb-stat">节点 <b id="gNode">51</b></span>
+          <span class="gb-stat">关系 <b id="gRel">63</b></span>
           <span class="gb-sep"></span>
           <span class="gb-filter">全部类型</span>
           <div class="seg" id="domainSeg">
             <button class="on" data-domain="all">全部</button>
-            <button data-domain="D1">孟菲斯</button>
-            <button data-domain="D2">宠物服饰</button>
+            <button data-domain="D1">孟菲斯设计</button>
           </div>
         </div>
         <div class="gb-right">
@@ -190,8 +189,8 @@
         <p class="lead-sm">每个知识元都附带可回访的文献，证据状态由来源派生而非手填。单源封顶 <code>source_backed</code>，外部核实仅人工盖章。</p>
         <div class="src-tools">
           <input class="gsearch" id="srcSearch" placeholder="⌕ 检索文献…">
-          <div class="seg" id="srcDomain"><button class="on" data-domain="all">全部</button><button data-domain="D1">孟菲斯</button><button data-domain="D2">宠物服饰</button></div>
-          <span class="arc-count" id="srcCount">46 篇</span>
+          <div class="seg" id="srcDomain"><button class="on" data-domain="all">全部</button><button data-domain="D1">孟菲斯设计</button></div>
+          <span class="arc-count" id="srcCount">25 篇</span>
         </div>
         <div class="src-table" id="srcTable"></div>
       </div>
