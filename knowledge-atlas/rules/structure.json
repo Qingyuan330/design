@@ -1,0 +1,458 @@
+{
+  "authority": "rules/structure.json · 层级与成员由 Agent 语义判定后登记，脚本只做投影",
+  "note": "多对多网状：一个 KU 可属多个 Topic；脚本不得按相似度或画面需要虚构 Topic。",
+  "domains": [
+    {
+      "id": "D1",
+      "name": "孟菲斯设计：语境与流变",
+      "en": "Memphis Design in Context",
+      "note": "以孟菲斯为个案，考察设计思潮的历史动因、形式语言与后续影响"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "DM1",
+      "name": "历史语境",
+      "domain": "D1",
+      "note": "消费社会、后现代主义与批判理论的交织"
+    },
+    {
+      "id": "DM2",
+      "name": "形式语言",
+      "domain": "D1",
+      "note": "色彩、纹样、材料与装饰的编码方式"
+    },
+    {
+      "id": "DM3",
+      "name": "跨领域流变",
+      "domain": "D1",
+      "note": "形式语言在海报、室内、陶瓷、新媒体中的迁移"
+    }
+  ],
+  "themes": [
+    {
+      "id": "TH1",
+      "name": "孟菲斯的兴起语境",
+      "dimension": "DM1"
+    },
+    {
+      "id": "TH2",
+      "name": "批判理论与美学源流",
+      "dimension": "DM1"
+    },
+    {
+      "id": "TH3",
+      "name": "高饱和与几何编码",
+      "dimension": "DM2"
+    },
+    {
+      "id": "TH4",
+      "name": "跨媒介应用谱系",
+      "dimension": "DM3"
+    }
+  ],
+  "topics": [
+    {
+      "id": "T1",
+      "name": "1981年意大利消费社会与孟菲斯成立",
+      "theme": "TH1"
+    },
+    {
+      "id": "T2",
+      "name": "法兰克福学派／现象学／解构主义三条源流",
+      "theme": "TH2"
+    },
+    {
+      "id": "T3",
+      "name": "索特萨斯：大众消费还是精英设计",
+      "theme": "TH2"
+    },
+    {
+      "id": "T4",
+      "name": "撞色、几何纹样、非常规材料与戏谑装饰",
+      "theme": "TH3"
+    },
+    {
+      "id": "T5",
+      "name": "孟菲斯在海报、室内、陶瓷、H5、景观中的迁移",
+      "theme": "TH4"
+    }
+  ],
+  "memberships": [
+    {
+      "ku": "sottsass",
+      "topics": [
+        "T1",
+        "T3"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "sparke",
+      "topics": [
+        "T1",
+        "T2"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "tanglin",
+      "topics": [
+        "T2"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "zhangfuye",
+      "topics": [
+        "T2"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "chuxiaoqing",
+      "topics": [
+        "T3"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "lujinghua",
+      "topics": [
+        "T1"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "zhangming",
+      "topics": [
+        "T3"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "baoyixi",
+      "topics": [
+        "T4"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "memphis-group",
+      "topics": [
+        "T1",
+        "T4"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "italy",
+      "topics": [
+        "T1",
+        "T2"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "milan",
+      "topics": [
+        "T1"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "postmodernism",
+      "topics": [
+        "T2",
+        "T4"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "pop-design",
+      "topics": [
+        "T1",
+        "T2"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "consumerism80",
+      "topics": [
+        "T1",
+        "T3"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "critical-design",
+      "topics": [
+        "T2",
+        "T3"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "frankfurt",
+      "topics": [
+        "T2"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "phenomenology",
+      "topics": [
+        "T2"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "deconstruction",
+      "topics": [
+        "T2"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "kitsch-elegance",
+      "topics": [
+        "T3",
+        "T4"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "elite-mass",
+      "topics": [
+        "T3"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "color-clash",
+      "topics": [
+        "T4",
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "geometric",
+      "topics": [
+        "T4",
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "unconventional-mat",
+      "topics": [
+        "T4"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "playful-ornament",
+      "topics": [
+        "T4"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "visual-structure",
+      "topics": [
+        "T4",
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "tahiti",
+      "topics": [
+        "T3",
+        "T4"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "carlton",
+      "topics": [
+        "T3",
+        "T4"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "founding",
+      "topics": [
+        "T1"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "dissolution",
+      "topics": [
+        "T1",
+        "T5"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "pub-aesthetics",
+      "topics": [
+        "T2"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "pub-sparke",
+      "topics": [
+        "T1",
+        "T3"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "pub-critical",
+      "topics": [
+        "T2"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "pub-sottsass",
+      "topics": [
+        "T3"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "pub-kitsch",
+      "topics": [
+        "T3",
+        "T4"
+      ],
+      "role": "核心举证"
+    },
+    {
+      "ku": "app-poster",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-interior",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-ceramics",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-h5",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-landscape",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-brand",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-leather",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-3d",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-kindergarten",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-market",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-interior-peng",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-interior-wang",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-leathergoods",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-redculture",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-culturalcreative",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "app-packaging",
+      "topics": [
+        "T5"
+      ],
+      "role": "支撑举证"
+    },
+    {
+      "ku": "bauhaus",
+      "topics": [
+        "T2",
+        "T4"
+      ],
+      "role": "支撑举证"
+    }
+  ]
+}

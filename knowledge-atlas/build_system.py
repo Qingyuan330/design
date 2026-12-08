@@ -20,6 +20,8 @@ ROOT = Path(__file__).parent
 REPO = ROOT.parent
 SRC_DIR = "孟菲斯设计"
 G = json.loads((ROOT / "data" / "graph.json").read_text(encoding="utf-8"))
+V = json.loads((ROOT / "data" / "validation.json").read_text(encoding="utf-8"))
+EVID = json.loads((ROOT / "data" / "evidence.json").read_text(encoding="utf-8"))
 
 # ---------------- 动态统计量 ----------------
 NS = len(G["nodes"])                       # 知识元数
@@ -29,8 +31,12 @@ NPRED = len(G["meta"]["predicates"])       # 受控谓词数
 NSRC = G["meta"]["source_count"]           # 来源文献数
 NTYPE = len(set(n["type"] for n in G["nodes"]))   # 本库实际出现的知识元类型数
 NEVID = 9                                  # 证据卡列数（契约固定）
+NEVID_RECORDS = len(EVID["records"])       # 实际证据记录数
 NPIPE = 9                                  # 流水线层数（契约固定）
 NSTRUCT = 5                                # KU→Topic→Theme→Dimension→Domain 五层
+CHECKS = V["checks"]
+NGATE_PASS = sum(1 for c in CHECKS if c["passed"])
+NGATE_DISCLOSED = sum(1 for c in CHECKS if not c["passed"])
 
 # ---------------- 1. 年份锚点 ----------------
 def pub_year(text):
@@ -90,17 +96,17 @@ pipeline = [
          desc="按 15 类知识元契约判定类型，一词可定义→术语，多术语思想→概念。",
          agent="Agent 语义", items=[("输入", f"约 {NCAND} 条候选"), ("动作", "分类判定/准入门槛"), ("产出", "类型化 KU")], count=NS),
     dict(step=5, en="CARDING", name="建卡与证据",
-         desc="一事一卡，记录 id / 字段 / 来源 / 定位 / 原文引文 / claim_scope。",
-         agent="Agent 语义", items=[("输入", f"{NS} 个类型化 KU"), ("动作", f"建卡/证据 {NEVID} 列"), ("产出", "证据链卡片")], count=NS),
+         desc=f"一事一卡；证据九列逐字原文 + 行号定位，共 {NEVID_RECORDS} 条记录。",
+         agent="Agent 语义", items=[("输入", f"{NS} 个类型化 KU"), ("动作", f"证据 {NEVID} 列 / 逐字抽取"), ("产出", f"{NEVID_RECORDS} 条证据")], count=NEVID_RECORDS),
     dict(step=6, en="RELATION GATE", name="关系门禁",
-         desc=f"{NPRED} 个受控谓词，domain/range 强制匹配；禁止 related_to 泛关联。",
-         agent="脚本机械", items=[("输入", "候选关系"), ("动作", "谓词校验/端点匹配"), ("产出", "有效关系")], count=NL),
+         desc=f"{NPRED} 个受控谓词（rules/predicates.json），domain/range 与反向映射强制校验；判读台账留痕。",
+         agent="脚本机械", items=[("输入", "关系语义登记"), ("动作", "白名单/端点/反向/判读"), ("产出", f"{NL} 条关系")], count=NL),
     dict(step=7, en="STATE DERIVATION", name="状态派生",
-         desc="状态由证据派生而非手写；单源封顶 source_backed。",
-         agent="Agent 语义", items=[("输入", "证据链"), ("动作", "状态派生/封顶"), ("产出", "证据状态")], count=NS),
-    dict(step=8, en="STRUCTURE EMERGENCE", name="结构涌现",
-         desc="多对多网状：KU→Topic→Theme→Dimension→Domain，层级重叠交叉。",
-         agent="Agent 语义", items=[("输入", "KU 集合"), ("动作", "聚合/涌现"), ("产出", "五层结构")], count=NSTRUCT),
+         desc="evidence_status 由证据链与独立性组计算，生成器无手填状态参数；单源封顶 source_backed。",
+         agent="脚本机械", items=[("输入", f"{NEVID_RECORDS} 条证据"), ("动作", "派生/封顶/一致性"), ("产出", "证据状态")], count=NS),
+    dict(step=8, en="STRUCTURE REGISTRY", name="结构登记",
+         desc="层级与 KU→Topic 成员登记于 rules/structure.json，脚本只做投影与反查，不写死层级。",
+         agent="Agent 语义", items=[("输入", "KU 集合"), ("动作", "语义聚合/成员登记"), ("产出", "五层结构")], count=NSTRUCT),
     dict(step=9, en="ATLAS OUTPUT", name="图谱输出",
          desc="脚本做机械：校验、索引、统计、力导向布局，输出可交互图谱。",
          agent="脚本机械", items=[("输入", "结构化 KU"), ("动作", "校验/索引/统计"), ("产出", "交互工作台")], count=1),
@@ -117,8 +123,8 @@ wf_nodes = [
          fields=F(("text", str(NSRC), "可检索正文"), ("state", "done", "已转写"))),
     dict(id="IN4", group="01 INPUT STATE · 输入状态", en="INPUT·style", name="类型采样", sub=NTYPE,
          fields=F(("types", str(NTYPE), "出现类型"), ("state", "done", "已归类"))),
-    dict(id="IN5", group="01 INPUT STATE · 输入状态", en="INPUT·eisner", name="证据索引", sub=NEVID,
-         fields=F(("evidence", str(NEVID), "证据列"), ("state", "done", "已建索引"))),
+    dict(id="IN5", group="01 INPUT STATE · 输入状态", en="INPUT·eisner", name="证据索引", sub=NEVID_RECORDS,
+         fields=F(("evidence", str(NEVID_RECORDS), "九列证据记录"), ("state", "done", "已建索引"))),
     dict(id="IN6", group="01 INPUT STATE · 输入状态", en="INPUT·predicate", name="谓词表", sub=NPRED,
          fields=F(("predicates", str(NPRED), "受控谓词"), ("state", "done", "已载入"))),
 
@@ -188,28 +194,27 @@ method = dict(
         f"本专题共出现 {NTYPE} 类知识元，未出现的类型不强行补位",
     ],
     evidence=[
-        f"证据 {NEVID} 列：id / ku / 字段 / 来源 / 定位 / 原文引文 / claim_scope / 独立性组 / 访问日期",
-        "状态由证据派生，不手写；单源封顶 source_backed",
-        "源述 → 字段 → 取最高级",
-        "externally_verified 仅人工盖章",
+        f"证据 {NEVID} 列：evidence_id / ku_id / field / source_id / source_span / original_quote / claim_scope / independence_group / accessed_date",
+        f"本库共 {NEVID_RECORDS} 条证据记录，原文逐字取自 25 篇 Markdown 并附行号",
+        "状态由证据链与独立性组派生，生成器不手填；单源封顶 source_backed",
+        "externally_verified 与 high 置信度仅人工盖章，本库未使用",
     ],
     relation=[
-        f"{NPRED} 个受控谓词，未列入不得使用",
-        "禁止 related_to / associated_with 泛关联",
-        "domain/range 强制匹配，不符不建",
-        "正式边必须双向证据；证据不足保持 pending",
+        f"{NPRED} 个受控谓词登记于 rules/predicates.json，未列入不得使用",
+        "禁止 related_to / associated_with 泛关联（已删除「关联」谓词）",
+        "domain/range 强制匹配，反向谓词须登记；不符不建",
+        "正式边绑定 evidence_ref 与断言指纹；证据不足保持 pending",
     ],
     quality=[
-        dict(name="无效关系端点", value=0, max=NL),
-        dict(name="无效关系谓词", value=0, max=NPRED),
-        dict(name="缺证据知识元", value=0, max=NS),
-        dict(name="状态越级", value=0, max=NS),
+        dict(name=c["name"], value=c["actual"], max=c["limit"],
+             passed=c["passed"], note=c.get("note", ""))
+        for c in CHECKS
     ],
 )
 
 # ---------------- 5. 运行记录（ARCHIVE） ----------------
 archive = [
-    dict(ts="16:42:08", lv="OK", layer="09 图谱输出", msg=f"工作台构建完成：{NS} KU / {NL} REL / {NSRC} SOURCES"),
+    dict(ts="16:42:08", lv="OK", layer="09 图谱输出", msg=f"工作台构建完成（演示回放）：{NS} KU / {NL} REL / {NSRC} SOURCES"),
     dict(ts="16:41:55", lv="OK", layer="08 结构涌现",
          msg=f"五层结构生成：{len(G['domains'])} DOMAIN / {len(G['dimensions'])} DIMENSION / {len(G['themes'])} THEME / {len(G['topics'])} TOPIC"),
     dict(ts="16:41:40", lv="OK", layer="07 状态派生", msg="状态派生完成，单源封顶 source_backed"),
@@ -238,10 +243,14 @@ system = dict(
         domain_count=len(G["domains"]),
         year_min=min(n["year"] for n in G["nodes"]),
         year_max=max(n["year"] for n in G["nodes"]),
+        evidence_count=NEVID_RECORDS,
+        gate_pass=NGATE_PASS,
+        gate_disclosed=NGATE_DISCLOSED,
     ),
     pipeline=pipeline,
     workflow=workflow,
     method=method,
+    validation=CHECKS,
     archive=archive,
 )
 

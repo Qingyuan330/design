@@ -137,7 +137,7 @@ function topicKeys(id){
 function nodeVisible(n){
   if (S.domain!=='all' && n.domain!==S.domain) return false;
   if (S.type && n.type!==S.type) return false;
-  if (S.topic) { const k=topicKeys(S.topic); if(!k.some(x=>(n.title+n.brief+n.en).includes(x))) return false; }
+  if (S.topic) { if(!(n.topic_memberships||[]).includes(S.topic)) return false; }
   if (S.evoYear!==null && n.year>S.evoYear) return false;
   if (S.search) { const q=S.search.toLowerCase(); if(!(n.title.toLowerCase().includes(q)||n.en.toLowerCase().includes(q)||n.brief.toLowerCase().includes(q))) return false; }
   return true;
@@ -317,10 +317,18 @@ function fit(){
 }
 function renderAside(n){
   const el=$('#aside');
-  if(!n){el.innerHTML=`<div class="aside-empty"><svg width="42" height="42" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="21" cy="21" r="3.5"/><circle cx="8" cy="10" r="2.5"/><circle cx="34" cy="11" r="2.5"/><circle cx="33" cy="33" r="2.5"/><circle cx="9" cy="32" r="2.5"/><path d="M21 21L8 10M21 21L34 11M21 21L33 33M21 21L9 32" stroke-dasharray="2 3"/></svg><h3>点击任一知识元</h3><p>查看它的类型、来源文献、证据状态<br>以及它与其它知识元的关系</p></div>`;return;}
-  const rel=S.links.filter(l=>l.visible&&(l.a===n||l.b===n)).map(l=>({other:l.a===n?l.b:l.a,p:l.predicate,dir:l.a===n?'→':'←'}));
+  if(!n){el.innerHTML=`<div class="aside-empty"><svg width="42" height="42" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="21" cy="21" r="3.5"/><circle cx="8" cy="10" r="2.5"/><circle cx="34" cy="11" r="2.5"/><circle cx="33" cy="33" r="2.5"/><circle cx="9" cy="32" r="2.5"/><path d="M21 21L8 10M21 21L34 11M21 21L33 33M21 21L9 32" stroke-dasharray="2 3"/></svg><h3>点击任一知识元</h3><p>查看类型、逐字原文、证据状态、所属议题<br>以及它与其它知识元的关系</p></div>`;return;}
+  const rel=S.links.filter(l=>l.visible&&(l.a===n||l.b===n)).map(l=>({other:l.a===n?l.b:l.a,p:l.predicate,dir:l.a===n?'→':'←',st:l.review_status,inv:l.inverse}));
   const statusCn={source_backed:'来源支持',partially_verified:'部分核实',unverified:'未核实',externally_verified:'外部核实'};
   const confCn={high:'高',medium:'中',low:'低'};
+  const qCn={exact:'精确匹配',contextual:'上下文命中',weak:'宽匹配',none:'无逐字原文'};
+  const evList=(n.evidence||[]);
+  const evHtml=evList.map(e=>`<div class="evrow">
+      <div class="evmeta"><span>${esc(e.evidence_id)}</span><span>${esc(e.source_span)}</span><span>${qCn[e.match_quality]||esc(e.match_quality)}</span></div>
+      <div class="evq">${e.original_quote?'“'+esc(e.original_quote.slice(0,150))+(e.original_quote.length>150?'…':'')+'”':'<i>无逐字原文，状态已诚实降级为 unverified</i>'}</div>
+      <div class="evscope">${esc(e.claim_scope)} · ${esc(e.independence_group)} · ${esc(e.review_status)}</div>
+    </div>`).join('');
+  const tpHtml=(n.topic_memberships||[]).map(id=>{const t=G.topics.find(x=>x.id===id);return t?`<span class="tag">${esc(t.name)}</span>`:'';}).join('');
   el.innerHTML=`
     <div class="khead"><div class="kicker">KNOWLEDGE UNIT · ${n.id.toUpperCase()} · ${n.year}</div>
       <h2>${esc(n.title)}</h2><div class="en">${esc(n.en)}</div>
@@ -329,9 +337,12 @@ function renderAside(n){
         <span class="tag ${n.evidence_status==='unverified'?'y':'g'}">${statusCn[n.evidence_status]||n.evidence_status}</span>
         <span class="tag">置信度 ${confCn[n.confidence]||n.confidence}</span></div></div>
     <div class="ksec"><h4>知识陈述 / CLAIM</h4><p>${esc(n.brief)}</p></div>
-    <div class="ksec"><h4>来源证据 / EVIDENCE</h4><div class="src-link" data-src="${esc(n.source)}"><small>可回访文献</small>${esc(n.source)}</div></div>
+    <div class="ksec"><h4>所属议题 / TOPIC MEMBERSHIPS · ${(n.topic_memberships||[]).length}</h4><div class="tags">${tpHtml||'<span class="muted">（未挂载）</span>'}</div></div>
+    <div class="ksec"><h4>来源证据 / EVIDENCE · ${evList.length}</h4>
+      <div class="src-link" data-src="${esc(n.source)}"><small>可回访文献</small>${esc(n.source)}</div>
+      <div class="evlist">${evHtml||'<span class="muted">（暂无证据记录）</span>'}</div></div>
     <div class="ksec"><h4>关系 / RELATIONS · ${rel.length}</h4>
-      <div class="rel-list">${rel.map(r=>`<div class="rel" data-id="${r.other.id}"><span class="pv">${esc(r.p)}</span><span class="nm">${esc(r.other.title)}</span><span class="ar">${r.dir}</span></div>`).join('')||'<span class="muted" style="font-size:11px">（暂无显式关系）</span>'}</div></div>`;
+      <div class="rel-list">${rel.map(r=>`<div class="rel" data-id="${r.other.id}"><span class="pv">${esc(r.p)}</span><span class="nm">${esc(r.other.title)}</span><span class="ar">${r.dir}</span>${r.st==='pending'?'<span class="pend">待核</span>':''}</div>`).join('')||'<span class="muted" style="font-size:11px">（暂无显式关系）</span>'}</div></div>`;
   el.querySelectorAll('.rel').forEach(r=>r.onclick=()=>{const t=S.byId.get(r.dataset.id);if(t){select(t);centerOn(t);}});
   el.querySelector('.src-link')?.addEventListener('click',function(){setView('sources');$('#srcSearch').value=this.dataset.src.split('/').pop().replace('.md','');renderSources();});
 }
@@ -581,13 +592,9 @@ function renderStructure(){
       const themes=G.themes.filter(t=>t.dimension===dim.id);
       return themes.map(th=>{
         const topics=G.topics.filter(t=>t.theme===th.id);
+        // 成员来自 rules/structure.json 的 topic_memberships 投影，不再用关键词猜测
         const ids=new Set();
-        topics.forEach(tp=>{
-          const keys=topicKeys(tp.id);
-          G.nodes.forEach(n=>{if((n.title+n.brief+n.en).includes(keys[0]||'@@'))ids.add(n.id);});
-        });
-        // 兜底：按维度关键词关联
-        if(!ids.size) G.nodes.forEach(n=>{if(n.domain===d.id&&(n.title+n.brief).includes(dim.name.slice(0,2)))ids.add(n.id);});
+        topics.forEach(tp=>{ (tp.members||[]).forEach(id=>ids.add(id)); });
         const ns=[...ids].map(id=>S.byId.get(id)).filter(Boolean);
         return `<div class="theme-block"><div class="tb-topic">${esc(th.name)}</div>
           <div class="tb-desc">${esc(dim.name)} · ${esc(dim.note)}</div>
@@ -634,7 +641,11 @@ function renderMethod(){
   $('#mClass').innerHTML=Y.method.classification.map(x=>`<li>${esc(x)}</li>`).join('');
   $('#mEvidence').innerHTML=Y.method.evidence.map(x=>`<li>${esc(x)}</li>`).join('');
   $('#mRelation').innerHTML=Y.method.relation.map(x=>`<li>${esc(x)}</li>`).join('');
-  $('#mQuality').innerHTML=Y.method.quality.map(q=>`<div class="qrow"><span class="qn">${esc(q.name)}</span><span class="qbar"><i style="width:0"></i></span><span class="qv">${q.value}/${q.max}</span></div>`).join('');
+  const qs=Y.method.quality||[];
+  $('#mQuality').innerHTML=qs.map(q=>`<div class="qrow ${q.passed?'':'qwarn'}"><span class="qn">${esc(q.name)}</span><span class="qbar"><i style="width:${q.passed?0:Math.min(100,Number(q.value)*8)}%;${q.passed?'':'background:#ff7db4'}"></i></span><span class="qv">${q.value}/${q.max}</span></div>`).join('');
+  const pass=qs.filter(q=>q.passed).length, disclosed=qs.length-pass;
+  const gp=$('#gatePass'); if(gp) gp.textContent=`✓ ${pass} 项机械校验通过 · ${disclosed} 项证据缺口如实披露`;
+  const gn=$('#gateNote'); if(gn) gn.textContent=`注：机械检查只表示格式与形状合法，不代表语义真实。${disclosed} 项未达零值的项目按实测值保留，不删除、不抹平；单源支持一律标为 source_backed。`;
 }
 
 /* ================= 视图切换 ================= */

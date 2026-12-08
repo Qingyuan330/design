@@ -1,0 +1,384 @@
+{
+  "authority": "rules/relations.json · 关系语义登记（Agent 判定，脚本只读）",
+  "note": "正式边须经 data/relation-reviews.jsonl 判读；脚本只做白名单与端点校验。",
+  "relations": [
+    {
+      "source": "sottsass",
+      "target": "memphis-group",
+      "predicate": "创立",
+      "note": "索特萨斯为孟菲斯创始人"
+    },
+    {
+      "source": "memphis-group",
+      "target": "milan",
+      "predicate": "发生于",
+      "note": "1981年成立于米兰"
+    },
+    {
+      "source": "memphis-group",
+      "target": "italy",
+      "predicate": "发生于",
+      "note": "意大利设计语境"
+    },
+    {
+      "source": "founding",
+      "target": "memphis-group",
+      "predicate": "标志事件",
+      "note": "1981年成立"
+    },
+    {
+      "source": "dissolution",
+      "target": "memphis-group",
+      "predicate": "标志事件",
+      "note": "1987年解散"
+    },
+    {
+      "source": "sparke",
+      "target": "pub-sparke",
+      "predicate": "作者",
+      "note": "一手叙事"
+    },
+    {
+      "source": "sparke",
+      "target": "pub-critical",
+      "predicate": "作者",
+      "note": "批判性设计梳理"
+    },
+    {
+      "source": "tanglin",
+      "target": "pub-aesthetics",
+      "predicate": "作者",
+      "note": ""
+    },
+    {
+      "source": "zhangfuye",
+      "target": "pub-aesthetics",
+      "predicate": "作者",
+      "note": ""
+    },
+    {
+      "source": "chuxiaoqing",
+      "target": "pub-sottsass",
+      "predicate": "作者",
+      "note": ""
+    },
+    {
+      "source": "lujinghua",
+      "target": "consumerism80",
+      "predicate": "研究",
+      "note": ""
+    },
+    {
+      "source": "zhangming",
+      "target": "pub-kitsch",
+      "predicate": "作者",
+      "note": ""
+    },
+    {
+      "source": "baoyixi",
+      "target": "visual-structure",
+      "predicate": "提出",
+      "note": ""
+    },
+    {
+      "source": "pub-aesthetics",
+      "target": "frankfurt",
+      "predicate": "论证",
+      "note": "源流一"
+    },
+    {
+      "source": "pub-aesthetics",
+      "target": "phenomenology",
+      "predicate": "论证",
+      "note": "源流二"
+    },
+    {
+      "source": "pub-aesthetics",
+      "target": "deconstruction",
+      "predicate": "论证",
+      "note": "源流三"
+    },
+    {
+      "source": "frankfurt",
+      "target": "critical-design",
+      "predicate": "源流",
+      "note": ""
+    },
+    {
+      "source": "phenomenology",
+      "target": "critical-design",
+      "predicate": "源流",
+      "note": ""
+    },
+    {
+      "source": "deconstruction",
+      "target": "critical-design",
+      "predicate": "源流",
+      "note": ""
+    },
+    {
+      "source": "postmodernism",
+      "target": "pop-design",
+      "predicate": "源流",
+      "note": ""
+    },
+    {
+      "source": "pop-design",
+      "target": "memphis-group",
+      "predicate": "影响",
+      "note": "形式先导"
+    },
+    {
+      "source": "consumerism80",
+      "target": "memphis-group",
+      "predicate": "历史语境",
+      "note": ""
+    },
+    {
+      "source": "consumerism80",
+      "target": "elite-mass",
+      "predicate": "议题",
+      "note": ""
+    },
+    {
+      "source": "critical-design",
+      "target": "memphis-group",
+      "predicate": "思想背景",
+      "note": ""
+    },
+    {
+      "source": "sottsass",
+      "target": "elite-mass",
+      "predicate": "体现",
+      "note": "产品取向的核心张力"
+    },
+    {
+      "source": "pub-sottsass",
+      "target": "elite-mass",
+      "predicate": "论证",
+      "note": ""
+    },
+    {
+      "source": "pub-kitsch",
+      "target": "kitsch-elegance",
+      "predicate": "提出",
+      "note": ""
+    },
+    {
+      "source": "memphis-group",
+      "target": "color-clash",
+      "predicate": "形式语言",
+      "note": ""
+    },
+    {
+      "source": "memphis-group",
+      "target": "geometric",
+      "predicate": "形式语言",
+      "note": ""
+    },
+    {
+      "source": "memphis-group",
+      "target": "unconventional-mat",
+      "predicate": "形式语言",
+      "note": ""
+    },
+    {
+      "source": "memphis-group",
+      "target": "playful-ornament",
+      "predicate": "形式语言",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "postmodernism",
+      "predicate": "体现",
+      "note": "反现代主义配色"
+    },
+    {
+      "source": "geometric",
+      "target": "postmodernism",
+      "predicate": "体现",
+      "note": ""
+    },
+    {
+      "source": "playful-ornament",
+      "target": "kitsch-elegance",
+      "predicate": "体现",
+      "note": ""
+    },
+    {
+      "source": "sottsass",
+      "target": "tahiti",
+      "predicate": "创作者",
+      "note": "1981"
+    },
+    {
+      "source": "sottsass",
+      "target": "carlton",
+      "predicate": "创作者",
+      "note": "1981"
+    },
+    {
+      "source": "tahiti",
+      "target": "memphis-group",
+      "predicate": "代表作",
+      "note": ""
+    },
+    {
+      "source": "carlton",
+      "target": "memphis-group",
+      "predicate": "代表作",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-poster",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "geometric",
+      "target": "app-poster",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-interior",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "geometric",
+      "target": "app-interior",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "unconventional-mat",
+      "target": "app-ceramics",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-h5",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "geometric",
+      "target": "app-landscape",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-brand",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "app-poster",
+      "target": "dissolution",
+      "predicate": "后续影响",
+      "note": "形式语言在解散后持续迁移"
+    },
+    {
+      "source": "app-interior",
+      "target": "dissolution",
+      "predicate": "后续影响",
+      "note": ""
+    },
+    {
+      "source": "visual-structure",
+      "target": "app-poster",
+      "predicate": "分析框架",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-leather",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "geometric",
+      "target": "app-3d",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-kindergarten",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "geometric",
+      "target": "app-market",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-interior-peng",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "unconventional-mat",
+      "target": "app-interior-wang",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "geometric",
+      "target": "app-leathergoods",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-redculture",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "geometric",
+      "target": "app-culturalcreative",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "color-clash",
+      "target": "app-packaging",
+      "predicate": "应用于",
+      "note": ""
+    },
+    {
+      "source": "app-3d",
+      "target": "dissolution",
+      "predicate": "后续影响",
+      "note": "形式语言向动态媒介迁移"
+    },
+    {
+      "source": "app-culturalcreative",
+      "target": "dissolution",
+      "predicate": "后续影响",
+      "note": ""
+    },
+    {
+      "source": "bauhaus",
+      "target": "postmodernism",
+      "predicate": "对照",
+      "note": "功能决定论与后现代多元的对照"
+    },
+    {
+      "source": "memphis-group",
+      "target": "bauhaus",
+      "predicate": "批评/回应",
+      "note": "以反现代主义姿态回应包豪斯传统"
+    }
+  ]
+}

@@ -6,14 +6,17 @@
     "source_count": 25,
     "ku_count": 51,
     "rel_count": 63,
-    "predicate_count": 22,
+    "predicate_count": 21,
     "type_count": 10,
     "topic_count": 5,
     "theme_count": 4,
     "dimension_count": 3,
     "domain_count": 1,
     "year_min": 2013,
-    "year_max": 2025
+    "year_max": 2025,
+    "evidence_count": 53,
+    "gate_pass": 9,
+    "gate_disclosed": 3
   },
   "pipeline": [
     {
@@ -108,7 +111,7 @@
       "step": 5,
       "en": "CARDING",
       "name": "建卡与证据",
-      "desc": "一事一卡，记录 id / 字段 / 来源 / 定位 / 原文引文 / claim_scope。",
+      "desc": "一事一卡；证据九列逐字原文 + 行号定位，共 53 条记录。",
       "agent": "Agent 语义",
       "items": [
         [
@@ -117,33 +120,33 @@
         ],
         [
           "动作",
-          "建卡/证据 9 列"
+          "证据 9 列 / 逐字抽取"
         ],
         [
           "产出",
-          "证据链卡片"
+          "53 条证据"
         ]
       ],
-      "count": 51
+      "count": 53
     },
     {
       "step": 6,
       "en": "RELATION GATE",
       "name": "关系门禁",
-      "desc": "22 个受控谓词，domain/range 强制匹配；禁止 related_to 泛关联。",
+      "desc": "21 个受控谓词（rules/predicates.json），domain/range 与反向映射强制校验；判读台账留痕。",
       "agent": "脚本机械",
       "items": [
         [
           "输入",
-          "候选关系"
+          "关系语义登记"
         ],
         [
           "动作",
-          "谓词校验/端点匹配"
+          "白名单/端点/反向/判读"
         ],
         [
           "产出",
-          "有效关系"
+          "63 条关系"
         ]
       ],
       "count": 63
@@ -152,16 +155,16 @@
       "step": 7,
       "en": "STATE DERIVATION",
       "name": "状态派生",
-      "desc": "状态由证据派生而非手写；单源封顶 source_backed。",
-      "agent": "Agent 语义",
+      "desc": "evidence_status 由证据链与独立性组计算，生成器无手填状态参数；单源封顶 source_backed。",
+      "agent": "脚本机械",
       "items": [
         [
           "输入",
-          "证据链"
+          "53 条证据"
         ],
         [
           "动作",
-          "状态派生/封顶"
+          "派生/封顶/一致性"
         ],
         [
           "产出",
@@ -172,9 +175,9 @@
     },
     {
       "step": 8,
-      "en": "STRUCTURE EMERGENCE",
-      "name": "结构涌现",
-      "desc": "多对多网状：KU→Topic→Theme→Dimension→Domain，层级重叠交叉。",
+      "en": "STRUCTURE REGISTRY",
+      "name": "结构登记",
+      "desc": "层级与 KU→Topic 成员登记于 rules/structure.json，脚本只做投影与反查，不写死层级。",
       "agent": "Agent 语义",
       "items": [
         [
@@ -183,7 +186,7 @@
         ],
         [
           "动作",
-          "聚合/涌现"
+          "语义聚合/成员登记"
         ],
         [
           "产出",
@@ -312,12 +315,12 @@
         "group": "01 INPUT STATE · 输入状态",
         "en": "INPUT·eisner",
         "name": "证据索引",
-        "sub": 9,
+        "sub": 53,
         "fields": [
           [
             "evidence",
-            "9",
-            "证据列"
+            "53",
+            "九列证据记录"
           ],
           [
             "state",
@@ -331,11 +334,11 @@
         "group": "01 INPUT STATE · 输入状态",
         "en": "INPUT·predicate",
         "name": "谓词表",
-        "sub": 22,
+        "sub": 21,
         "fields": [
           [
             "predicates",
-            "22",
+            "21",
             "受控谓词"
           ],
           [
@@ -475,7 +478,7 @@
         "group": "03 INTERPRET · 解释",
         "en": "LINK·CONTEXT",
         "name": "语境链接",
-        "sub": 22,
+        "sub": 21,
         "fields": [
           [
             "context",
@@ -537,11 +540,11 @@
         "group": "04 EXECUTE · 执行",
         "en": "TOOLS",
         "name": "工具调用",
-        "sub": 22,
+        "sub": 21,
         "fields": [
           [
             "run_tools",
-            "22",
+            "21",
             "受控谓词校验"
           ],
           [
@@ -594,11 +597,11 @@
         "group": "05 RESULTS · 结果",
         "en": "OUTPUT·ACTION",
         "name": "动作输出",
-        "sub": 22,
+        "sub": 21,
         "fields": [
           [
             "action",
-            "22",
+            "21",
             "可校验谓词"
           ],
           [
@@ -759,46 +762,196 @@
       "本专题共出现 10 类知识元，未出现的类型不强行补位"
     ],
     "evidence": [
-      "证据 9 列：id / ku / 字段 / 来源 / 定位 / 原文引文 / claim_scope / 独立性组 / 访问日期",
-      "状态由证据派生，不手写；单源封顶 source_backed",
-      "源述 → 字段 → 取最高级",
-      "externally_verified 仅人工盖章"
+      "证据 9 列：evidence_id / ku_id / field / source_id / source_span / original_quote / claim_scope / independence_group / accessed_date",
+      "本库共 53 条证据记录，原文逐字取自 25 篇 Markdown 并附行号",
+      "状态由证据链与独立性组派生，生成器不手填；单源封顶 source_backed",
+      "externally_verified 与 high 置信度仅人工盖章，本库未使用"
     ],
     "relation": [
-      "22 个受控谓词，未列入不得使用",
-      "禁止 related_to / associated_with 泛关联",
-      "domain/range 强制匹配，不符不建",
-      "正式边必须双向证据；证据不足保持 pending"
+      "21 个受控谓词登记于 rules/predicates.json，未列入不得使用",
+      "禁止 related_to / associated_with 泛关联（已删除「关联」谓词）",
+      "domain/range 强制匹配，反向谓词须登记；不符不建",
+      "正式边绑定 evidence_ref 与断言指纹；证据不足保持 pending"
     ],
     "quality": [
       {
         "name": "无效关系端点",
         "value": 0,
-        "max": 63
+        "max": 0,
+        "passed": true,
+        "note": ""
       },
       {
-        "name": "无效关系谓词",
+        "name": "谓词越界（不在受控表）",
         "value": 0,
-        "max": 22
+        "max": 0,
+        "passed": true,
+        "note": ""
+      },
+      {
+        "name": "端点类型不符",
+        "value": 0,
+        "max": 0,
+        "passed": true,
+        "note": ""
+      },
+      {
+        "name": "反向谓词未登记",
+        "value": 0,
+        "max": 0,
+        "passed": true,
+        "note": ""
       },
       {
         "name": "缺证据知识元",
         "value": 0,
-        "max": 51
+        "max": 0,
+        "passed": true,
+        "note": ""
       },
       {
-        "name": "状态越级",
+        "name": "状态越级/手填",
         "value": 0,
-        "max": 51
+        "max": 0,
+        "passed": true,
+        "note": ""
+      },
+      {
+        "name": "来源路径缺失",
+        "value": 0,
+        "max": 0,
+        "passed": true,
+        "note": ""
+      },
+      {
+        "name": "文献零引用",
+        "value": 0,
+        "max": 0,
+        "passed": true,
+        "note": ""
+      },
+      {
+        "name": "KU→Topic 成员缺失",
+        "value": 0,
+        "max": 0,
+        "passed": true,
+        "note": ""
+      },
+      {
+        "name": "关系判读未核准（pending）",
+        "value": 2,
+        "max": 0,
+        "passed": false,
+        "note": "如实标注：Tahiti / Carlton 相关边证据不足，保留 pending 不转正"
+      },
+      {
+        "name": "逐字原文缺失",
+        "value": 2,
+        "max": 0,
+        "passed": false,
+        "note": "如实标注：两件作品年份归属无逐字原文，状态降为 unverified"
+      },
+      {
+        "name": "宽匹配证据（需人工复核）",
+        "value": 12,
+        "max": 0,
+        "passed": false,
+        "note": "如实标注：上下文命中的引文可回访，但未精确匹配陈述关键词"
       }
     ]
   },
+  "validation": [
+    {
+      "name": "无效关系端点",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "谓词越界（不在受控表）",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "端点类型不符",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "反向谓词未登记",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "缺证据知识元",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "状态越级/手填",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "来源路径缺失",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "文献零引用",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "KU→Topic 成员缺失",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "关系判读未核准（pending）",
+      "limit": 0,
+      "actual": 2,
+      "passed": false,
+      "note": "如实标注：Tahiti / Carlton 相关边证据不足，保留 pending 不转正"
+    },
+    {
+      "name": "逐字原文缺失",
+      "limit": 0,
+      "actual": 2,
+      "passed": false,
+      "note": "如实标注：两件作品年份归属无逐字原文，状态降为 unverified"
+    },
+    {
+      "name": "宽匹配证据（需人工复核）",
+      "limit": 0,
+      "actual": 12,
+      "passed": false,
+      "note": "如实标注：上下文命中的引文可回访，但未精确匹配陈述关键词"
+    }
+  ],
   "archive": [
     {
       "ts": "16:42:08",
       "lv": "OK",
       "layer": "09 图谱输出",
-      "msg": "工作台构建完成：51 KU / 63 REL / 25 SOURCES"
+      "msg": "工作台构建完成（演示回放）：51 KU / 63 REL / 25 SOURCES"
     },
     {
       "ts": "16:41:55",

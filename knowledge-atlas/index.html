@@ -201,7 +201,7 @@
       <div class="page">
         <div class="eyebrow accent">RULES · EVIDENCE · QUALITY GATE</div>
         <h1 class="page-title">标准与门槛</h1>
-        <p class="lead-sm">语义判断有契约，机械校验有门槛。所有规则来自《知识蒸馏系统搭建手册》，确保知识元可追溯、关系不泛滥、状态不越级。</p>
+        <p class="lead-sm">语义判断有契约，机械校验有门槛。规则登记于 rules/，证据与校验结果位于 data/，确保知识元可追溯、关系不泛滥、状态不越级。</p>
         <div class="method-grid">
           <div class="mcard">
             <div class="mc-head"><span class="mc-n">01</span><h3>分类判定顺序</h3><small>CLASSIFICATION</small></div>
@@ -218,8 +218,8 @@
           <div class="mcard">
             <div class="mc-head"><span class="mc-n">04</span><h3>质量门槛结果</h3><small>QUALITY GATE</small></div>
             <div id="mQuality"></div>
-            <div class="gate-pass">✓ 机械检查通过（查出轴 0）</div>
-            <p class="gate-note">注：机械检查只表示格式与形状合法，不代表语义真实。部分证据为单源，已如实标为 source_backed。</p>
+            <div class="gate-pass" id="gatePass">读取 data/validation.json …</div>
+            <p class="gate-note" id="gateNote">校验结果由 build_graph.py 生成，报告表 9 直接引用同一文件。</p>
           </div>
         </div>
       </div>

@@ -1,0 +1,336 @@
+{
+  "version": "1.0",
+  "authority": "rules/predicates.json · 本专题受控谓词唯一机器事实源",
+  "note": "未列入的谓词不得使用；related_to / associated_with 一类泛关联已删除。en / inverse_en 对齐 COPYS relation-types.yml 受控词表。",
+  "predicates": [
+    {
+      "id": "创立",
+      "en": "creator_of",
+      "inverse": "由…创立",
+      "inverse_en": "created_by",
+      "family": "时序与事件",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "institution"
+      ],
+      "desc": "人物 → 机构；表示创立关系"
+    },
+    {
+      "id": "发生于",
+      "en": "located_at",
+      "inverse": "所在地为",
+      "inverse_en": "location_of",
+      "family": "时序与事件",
+      "domain": [
+        "institution"
+      ],
+      "range": [
+        "place"
+      ],
+      "desc": "团体/事件 → 地点"
+    },
+    {
+      "id": "标志事件",
+      "en": "scene_of",
+      "inverse": "标志于",
+      "inverse_en": "occurred_at",
+      "family": "时序与事件",
+      "domain": [
+        "event"
+      ],
+      "range": [
+        "institution"
+      ],
+      "desc": "一次性事件 → 机构"
+    },
+    {
+      "id": "创作者",
+      "en": "creator_of",
+      "inverse": "由…创作",
+      "inverse_en": "created_by",
+      "family": "时序与事件",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "work"
+      ],
+      "desc": "人物 → 作品"
+    },
+    {
+      "id": "后续影响",
+      "en": "successor_of",
+      "inverse": "受后续影响",
+      "inverse_en": "predecessor_of",
+      "family": "时序与事件",
+      "domain": [
+        "procedure"
+      ],
+      "range": [
+        "event"
+      ],
+      "desc": "应用路径 → 解散事件；表示形式语言持续迁移"
+    },
+    {
+      "id": "作者",
+      "en": "author_of",
+      "inverse": "著者为",
+      "inverse_en": "authored_by",
+      "family": "著作与论证",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "publication"
+      ],
+      "desc": "人物 → 出版物；须有题录依据"
+    },
+    {
+      "id": "论证",
+      "en": "supports_claim",
+      "inverse": "被论证",
+      "inverse_en": "supported_by",
+      "family": "著作与论证",
+      "domain": [
+        "publication"
+      ],
+      "range": [
+        "concept"
+      ],
+      "desc": "出版物 → 概念"
+    },
+    {
+      "id": "提出",
+      "en": "introducer_of",
+      "inverse": "由…提出",
+      "inverse_en": "introduced_by",
+      "family": "著作与论证",
+      "domain": [
+        "person",
+        "publication"
+      ],
+      "range": [
+        "term",
+        "concept"
+      ],
+      "desc": "人物/出版物 → 术语或概念"
+    },
+    {
+      "id": "研究",
+      "en": "has_subject",
+      "inverse": "被研究",
+      "inverse_en": "subject_of",
+      "family": "著作与论证",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "culture"
+      ],
+      "desc": "人物 → 研究对象"
+    },
+    {
+      "id": "议题",
+      "en": "has_subject",
+      "inverse": "作为议题",
+      "inverse_en": "subject_of",
+      "family": "著作与论证",
+      "domain": [
+        "culture"
+      ],
+      "range": [
+        "concept"
+      ],
+      "desc": "语境 → 概念"
+    },
+    {
+      "id": "代表作",
+      "en": "exemplified_by",
+      "inverse": "代表作有",
+      "inverse_en": "instantiates",
+      "family": "著作与论证",
+      "domain": [
+        "work"
+      ],
+      "range": [
+        "institution"
+      ],
+      "desc": "作品 → 机构"
+    },
+    {
+      "id": "分析框架",
+      "en": "operationalized_by",
+      "inverse": "作为分析框架",
+      "inverse_en": "operationalizes",
+      "family": "形式与应用",
+      "domain": [
+        "term"
+      ],
+      "range": [
+        "procedure"
+      ],
+      "desc": "概念/术语 → 应用路径"
+    },
+    {
+      "id": "应用于",
+      "en": "uses_procedure",
+      "inverse": "被应用于",
+      "inverse_en": "procedure_used_by",
+      "family": "形式与应用",
+      "domain": [
+        "term"
+      ],
+      "range": [
+        "procedure"
+      ],
+      "desc": "形式语言 → 具体应用路径"
+    },
+    {
+      "id": "形式语言",
+      "en": "operationalizes",
+      "inverse": "属于…的形式语言",
+      "inverse_en": "operationalized_by",
+      "family": "形式与应用",
+      "domain": [
+        "institution"
+      ],
+      "range": [
+        "term"
+      ],
+      "desc": "团体 → 形式要素"
+    },
+    {
+      "id": "体现",
+      "en": "instantiates",
+      "inverse": "体现于",
+      "inverse_en": "exemplified_by",
+      "family": "形式与应用",
+      "domain": [
+        "person",
+        "term"
+      ],
+      "range": [
+        "concept",
+        "culture"
+      ],
+      "desc": "人物/形式要素 → 观念或思潮"
+    },
+    {
+      "id": "源流",
+      "en": "source_of",
+      "inverse": "源自",
+      "inverse_en": "derived_from",
+      "family": "谱系与语境",
+      "domain": [
+        "concept",
+        "culture"
+      ],
+      "range": [
+        "concept",
+        "culture"
+      ],
+      "desc": "美学源流汇入批判性设计"
+    },
+    {
+      "id": "影响",
+      "en": "influenced",
+      "inverse": "受…影响",
+      "inverse_en": "influenced_by",
+      "family": "谱系与语境",
+      "domain": [
+        "culture"
+      ],
+      "range": [
+        "institution"
+      ],
+      "desc": "形式先导 → 集团"
+    },
+    {
+      "id": "历史语境",
+      "en": "operationalizes",
+      "inverse": "以…为语境",
+      "inverse_en": "operationalized_by",
+      "family": "谱系与语境",
+      "domain": [
+        "culture"
+      ],
+      "range": [
+        "institution"
+      ],
+      "desc": "消费社会 → 集团"
+    },
+    {
+      "id": "思想背景",
+      "en": "influenced_by",
+      "inverse": "以…为背景",
+      "inverse_en": "influenced",
+      "family": "谱系与语境",
+      "domain": [
+        "concept"
+      ],
+      "range": [
+        "institution"
+      ],
+      "desc": "批判性设计 → 集团"
+    },
+    {
+      "id": "对照",
+      "en": "variant_of",
+      "inverse": "对照于",
+      "inverse_en": "variant_of",
+      "family": "谱系与语境",
+      "domain": [
+        "culture"
+      ],
+      "range": [
+        "culture"
+      ],
+      "desc": "包豪斯与现代主义 ↔ 后现代主义（对称谓词）"
+    },
+    {
+      "id": "批评/回应",
+      "en": "challenges_claim",
+      "inverse": "被批评/回应",
+      "inverse_en": "challenged_by",
+      "family": "谱系与语境",
+      "domain": [
+        "institution"
+      ],
+      "range": [
+        "culture"
+      ],
+      "desc": "集团 → 现代主义传统"
+    }
+  ],
+  "inverse_terms": [
+    "代表作有",
+    "以…为背景",
+    "以…为语境",
+    "体现于",
+    "作为分析框架",
+    "作为议题",
+    "受…影响",
+    "受后续影响",
+    "对照于",
+    "属于…的形式语言",
+    "所在地为",
+    "标志于",
+    "源自",
+    "由…创作",
+    "由…创立",
+    "由…提出",
+    "著者为",
+    "被应用于",
+    "被批评/回应",
+    "被研究",
+    "被论证"
+  ],
+  "families": [
+    "形式与应用",
+    "时序与事件",
+    "著作与论证",
+    "谱系与语境"
+  ]
+}

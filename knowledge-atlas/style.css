@@ -338,3 +338,14 @@ code{font-family:var(--mono);font-size:11px;color:var(--acc);background:#0d2b2b;
   .pipe-grid,.domain-grid,.method-grid{grid-template-columns:1fr}
   .hero{font-size:28px}
 }
+
+/* ---- 证据链、议题成员与判读披露 ---- */
+.evlist{display:flex;flex-direction:column;gap:8px;margin-top:9px}
+.evrow{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px 9px}
+.evmeta{display:flex;flex-wrap:wrap;gap:6px;font:9px var(--mono);color:var(--dim);margin-bottom:5px}
+.evmeta span{padding:1px 5px;border:1px solid var(--line);border-radius:2px}
+.evq{font-size:11px;line-height:1.6;color:#b9d4e0;word-break:break-word}
+.evscope{font:9px var(--mono);color:var(--mut);margin-top:5px}
+.ksec .tags{display:flex;flex-wrap:wrap;gap:5px}
+.pend{font:9px var(--mono);color:#ffb454;border:1px solid #6b4a1d;border-radius:2px;padding:1px 4px;margin-left:4px}
+.qwarn .qv,.qwarn .qn{color:#ff9ec4}

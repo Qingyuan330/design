@@ -1,0 +1,255 @@
+{
+  "authority": "data/source-registry.json · 02-sources/registry 等价物（只追加）",
+  "sources": [
+    {
+      "doc_id": "cnki-01",
+      "path": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
+      "title": "“孟菲斯”设计的美学源流探析_唐霖",
+      "kind": "text",
+      "independence_group": "book_cnki-01",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-02",
+      "path": "孟菲斯设计/“孟菲斯”设计风格在现代陶瓷装饰中的应用_刘璐.md",
+      "title": "“孟菲斯”设计风格在现代陶瓷装饰中的应用_刘璐",
+      "kind": "text",
+      "independence_group": "book_cnki-02",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-03",
+      "path": "孟菲斯设计/产品视觉性的深层结构——一个研究工业设计的视觉文化视角_鲍懿喜.md",
+      "title": "产品视觉性的深层结构——一个研究工业设计的视觉文化视角_鲍懿喜",
+      "kind": "text",
+      "independence_group": "book_cnki-03",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-04",
+      "path": "孟菲斯设计/从孟菲斯风格看皮革服装设计的多元化发展_史甜祎.md",
+      "title": "从孟菲斯风格看皮革服装设计的多元化发展_史甜祎",
+      "kind": "text",
+      "independence_group": "book_cnki-04",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-05",
+      "path": "孟菲斯设计/基于孟菲斯设计风格的3D视觉动效设计研究_张鑫乐.md",
+      "title": "基于孟菲斯设计风格的3D视觉动效设计研究_张鑫乐",
+      "kind": "text",
+      "independence_group": "book_cnki-05",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-06",
+      "path": "孟菲斯设计/基于孟菲斯风格的“其妙”休闲食品品牌形象设计应用研究_王奥翔.md",
+      "title": "基于孟菲斯风格的“其妙”休闲食品品牌形象设计应用研究_王奥翔",
+      "kind": "text",
+      "independence_group": "book_cnki-06",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-07",
+      "path": "孟菲斯设计/基于孟菲斯风格的三江程阳八寨侗族文化符号的景观表达研究_田凡超.md",
+      "title": "基于孟菲斯风格的三江程阳八寨侗族文化符号的景观表达研究_田凡超",
+      "kind": "text",
+      "independence_group": "book_cnki-07",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-08",
+      "path": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md",
+      "title": "大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆",
+      "kind": "text",
+      "independence_group": "book_cnki-08",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-09",
+      "path": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
+      "title": "孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克",
+      "kind": "text",
+      "independence_group": "book_cnki-09",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-10",
+      "path": "孟菲斯设计/孟菲斯与包豪斯_花花小马.md",
+      "title": "孟菲斯与包豪斯_花花小马",
+      "kind": "text",
+      "independence_group": "book_cnki-10",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-11",
+      "path": "孟菲斯设计/孟菲斯色彩在儿童室内空间的表达——以乡镇幼儿园为例_杨铭琬.md",
+      "title": "孟菲斯色彩在儿童室内空间的表达——以乡镇幼儿园为例_杨铭琬",
+      "kind": "text",
+      "independence_group": "book_cnki-11",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-12",
+      "path": "孟菲斯设计/孟菲斯色彩语言在海报设计中的运用_秦丽.md",
+      "title": "孟菲斯色彩语言在海报设计中的运用_秦丽",
+      "kind": "text",
+      "independence_group": "book_cnki-12",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-13",
+      "path": "孟菲斯设计/孟菲斯色彩语言在现代商业海报中的应用研究_梁澄.md",
+      "title": "孟菲斯色彩语言在现代商业海报中的应用研究_梁澄",
+      "kind": "text",
+      "independence_group": "book_cnki-13",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-14",
+      "path": "孟菲斯设计/孟菲斯风格元素在室内设计装饰中的应用_康悦.md",
+      "title": "孟菲斯风格元素在室内设计装饰中的应用_康悦",
+      "kind": "text",
+      "independence_group": "book_cnki-14",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-15",
+      "path": "孟菲斯设计/孟菲斯风格在创意市集设计中的应用_李周尧.md",
+      "title": "孟菲斯风格在创意市集设计中的应用_李周尧",
+      "kind": "text",
+      "independence_group": "book_cnki-15",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-16",
+      "path": "孟菲斯设计/孟菲斯风格在室内空间中的应用_彭玲俐.md",
+      "title": "孟菲斯风格在室内空间中的应用_彭玲俐",
+      "kind": "text",
+      "independence_group": "book_cnki-16",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-17",
+      "path": "孟菲斯设计/孟菲斯风格在现代室内设计中的应用研究_王若颖.md",
+      "title": "孟菲斯风格在现代室内设计中的应用研究_王若颖",
+      "kind": "text",
+      "independence_group": "book_cnki-17",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-18",
+      "path": "孟菲斯设计/孟菲斯风格在皮具设计中的研究与应用_王媛.md",
+      "title": "孟菲斯风格在皮具设计中的研究与应用_王媛",
+      "kind": "text",
+      "independence_group": "book_cnki-18",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-19",
+      "path": "孟菲斯设计/孟菲斯风格武汉红色文化主题宣传画设计研究_余劲松.md",
+      "title": "孟菲斯风格武汉红色文化主题宣传画设计研究_余劲松",
+      "kind": "text",
+      "independence_group": "book_cnki-19",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-20",
+      "path": "孟菲斯设计/孟菲斯风格的南昌“豫章好礼”文创产品设计应用研究_欧阳楷文.md",
+      "title": "孟菲斯风格的南昌“豫章好礼”文创产品设计应用研究_欧阳楷文",
+      "kind": "text",
+      "independence_group": "book_cnki-20",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-21",
+      "path": "孟菲斯设计/孟菲斯风格色彩元素在食品包装设计中的运用与研究_万金灵.md",
+      "title": "孟菲斯风格色彩元素在食品包装设计中的运用与研究_万金灵",
+      "kind": "text",
+      "independence_group": "book_cnki-21",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-22",
+      "path": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md",
+      "title": "孟菲斯：40年媚俗与优雅_张明",
+      "kind": "text",
+      "independence_group": "book_cnki-22",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-23",
+      "path": "孟菲斯设计/意大利的批判性设计(1965-1985)_彭妮·斯帕克.md",
+      "title": "意大利的批判性设计(1965-1985)_彭妮·斯帕克",
+      "kind": "text",
+      "independence_group": "book_cnki-23",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-24",
+      "path": "孟菲斯设计/新媒体时代下“孟菲斯”风格的设计应用研究_张圆.md",
+      "title": "新媒体时代下“孟菲斯”风格的设计应用研究_张圆",
+      "kind": "text",
+      "independence_group": "book_cnki-24",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    },
+    {
+      "doc_id": "cnki-25",
+      "path": "孟菲斯设计/消费主义视域下1980年代意大利孟菲斯艺术研究_卢婧华.md",
+      "title": "消费主义视域下1980年代意大利孟菲斯艺术研究_卢婧华",
+      "kind": "text",
+      "independence_group": "book_cnki-25",
+      "original_format": "CAJ/PDF → Markdown",
+      "accessed_date": "2026-12-08",
+      "status": "registered"
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "authority": "rules/units.json · 知识元语义登记（Agent 判定，脚本只读）",
+  "note": "evidence_status 与 confidence 由 data/evidence.json 派生，不在本文件中手填。",
+  "units": [
+    {
+      "id": "sottsass",
+      "title": "埃托雷·索特萨斯",
+      "en": "Ettore Sottsass",
+      "type": "person",
+      "domain": "D1",
+      "brief": "孟菲斯创始人，从奥利维蒂时期的产品设计转向80年代的后现代探索；其50—80年代取向被解读为大众消费与精英设计之间的张力。",
+      "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md"
+    },
+    {
+      "id": "sparke",
+      "title": "彭妮·斯帕克",
+      "en": "Penny Sparke",
+      "type": "person",
+      "domain": "D1",
+      "brief": "设计史学者，孟菲斯同时期观察者，提供一手叙事与意大利批判性设计的历史梳理。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "tanglin",
+      "title": "唐霖",
+      "en": "Tang Lin",
+      "type": "person",
+      "domain": "D1",
+      "brief": "与张夫也共同梳理孟菲斯设计的三条美学源流。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "zhangfuye",
+      "title": "张夫也",
+      "en": "Zhang Fuye",
+      "type": "person",
+      "domain": "D1",
+      "brief": "设计理论学者，参与孟菲斯美学源流研究。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "chuxiaoqing",
+      "title": "楚小庆",
+      "en": "Chu Xiaoqing",
+      "type": "person",
+      "domain": "D1",
+      "brief": "以索特萨斯为个案，分析其产品设计取向中的消费与精英张力。",
+      "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md"
+    },
+    {
+      "id": "lujinghua",
+      "title": "卢婧华",
+      "en": "Lu Jinghua",
+      "type": "person",
+      "domain": "D1",
+      "brief": "从消费主义视角研究1980年代意大利孟菲斯艺术。",
+      "source": "孟菲斯设计/消费主义视域下1980年代意大利孟菲斯艺术研究_卢婧华.md"
+    },
+    {
+      "id": "zhangming",
+      "title": "张明",
+      "en": "Zhang Ming",
+      "type": "person",
+      "domain": "D1",
+      "brief": "以“40年媚俗与优雅”概括孟菲斯的历史评价变迁。",
+      "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md"
+    },
+    {
+      "id": "baoyixi",
+      "title": "鲍懿喜",
+      "en": "Bao Yixi",
+      "type": "person",
+      "domain": "D1",
+      "brief": "从视觉文化视角研究工业设计的产品视觉性深层结构。",
+      "source": "孟菲斯设计/产品视觉性的深层结构——一个研究工业设计的视觉文化视角_鲍懿喜.md"
+    },
+    {
+      "id": "memphis-group",
+      "title": "孟菲斯集团",
+      "en": "Memphis Milano",
+      "type": "institution",
+      "domain": "D1",
+      "brief": "1981年成立于米兰的设计师团体，以反现代主义的色彩、纹样与戏谑姿态介入后现代设计。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "italy",
+      "title": "意大利",
+      "en": "Italy",
+      "type": "place",
+      "domain": "D1",
+      "brief": "孟菲斯兴起的地理与制度语境，70—80年代激进设计运动与消费社会交织。",
+      "source": "孟菲斯设计/意大利的批判性设计(1965-1985)_彭妮·斯帕克.md"
+    },
+    {
+      "id": "milan",
+      "title": "米兰",
+      "en": "Milan",
+      "type": "place",
+      "domain": "D1",
+      "brief": "孟菲斯集团成立与活动的城市，意大利设计产业中心。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "postmodernism",
+      "title": "后现代主义",
+      "en": "Postmodernism",
+      "type": "culture",
+      "domain": "D1",
+      "brief": "孟菲斯所属的整体设计思潮，反对现代主义的功能决定论，转向符号、历史与多元。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "pop-design",
+      "title": "波普设计",
+      "en": "Pop Design",
+      "type": "culture",
+      "domain": "D1",
+      "brief": "以大众文化、鲜艳色彩与消费符号为资源的60年代设计潮流，是孟菲斯的形式先导。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "consumerism80",
+      "title": "1980年代消费社会",
+      "en": "Consumer Society (1980s)",
+      "type": "culture",
+      "domain": "D1",
+      "brief": "孟菲斯兴起的经济语境：消费繁荣、符号消费与设计的大众化。",
+      "source": "孟菲斯设计/消费主义视域下1980年代意大利孟菲斯艺术研究_卢婧华.md"
+    },
+    {
+      "id": "critical-design",
+      "title": "批判性设计",
+      "en": "Critical Design",
+      "type": "concept",
+      "domain": "D1",
+      "brief": "1965—1985年意大利设计中以批判姿态介入社会与消费议题的实践谱系。",
+      "source": "孟菲斯设计/意大利的批判性设计(1965-1985)_彭妮·斯帕克.md"
+    },
+    {
+      "id": "frankfurt",
+      "title": "法兰克福学派批判美学",
+      "en": "Frankfurt School Critical Aesthetics",
+      "type": "concept",
+      "domain": "D1",
+      "brief": "唐霖等梳理的第一条美学源流，强调对文化工业与消费的批判。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "phenomenology",
+      "title": "现象学美学",
+      "en": "Phenomenological Aesthetics",
+      "type": "concept",
+      "domain": "D1",
+      "brief": "唐霖等梳理的第二条源流，关注知觉经验与物的显现。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "deconstruction",
+      "title": "解构主义美学",
+      "en": "Deconstructive Aesthetics",
+      "type": "concept",
+      "domain": "D1",
+      "brief": "唐霖等梳理的第三条源流，松动现代主义的确定性与等级。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "kitsch-elegance",
+      "title": "媚俗与优雅",
+      "en": "Kitsch and Elegance",
+      "type": "concept",
+      "domain": "D1",
+      "brief": "张明用以描述孟菲斯四十年间评价从“媚俗”到“优雅”的翻转。",
+      "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md"
+    },
+    {
+      "id": "elite-mass",
+      "title": "大众消费与精英设计",
+      "en": "Mass Consumption vs Elite Design",
+      "type": "concept",
+      "domain": "D1",
+      "brief": "楚小庆分析索特萨斯产品取向的核心问题意识。",
+      "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md"
+    },
+    {
+      "id": "color-clash",
+      "title": "高饱和撞色",
+      "en": "High-saturation Color Clash",
+      "type": "term",
+      "domain": "D1",
+      "brief": "孟菲斯形式语言核心：以高纯度对比色打破现代主义的克制配色。",
+      "source": "孟菲斯设计/孟菲斯色彩语言在海报设计中的运用_秦丽.md"
+    },
+    {
+      "id": "geometric",
+      "title": "几何纹样",
+      "en": "Geometric Pattern",
+      "type": "term",
+      "domain": "D1",
+      "brief": "以点线面、方格、斑马纹等抽象几何作为装饰母题。",
+      "source": "孟菲斯设计/孟菲斯色彩语言在现代商业海报中的应用研究_梁澄.md"
+    },
+    {
+      "id": "unconventional-mat",
+      "title": "非常规材料",
+      "en": "Unconventional Materials",
+      "type": "term",
+      "domain": "D1",
+      "brief": "使用塑料层压板、金属箔等非传统材料，强调材料的感官与反讽。",
+      "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md"
+    },
+    {
+      "id": "playful-ornament",
+      "title": "戏谑装饰",
+      "en": "Playful Ornament",
+      "type": "term",
+      "domain": "D1",
+      "brief": "以幽默、反讽、游戏化的装饰挑战“少即是多”的信条。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "visual-structure",
+      "title": "产品视觉性深层结构",
+      "en": "Deep Structure of Product Visuality",
+      "type": "term",
+      "domain": "D1",
+      "brief": "鲍懿喜从视觉文化视角提出的产品视觉性分析框架。",
+      "source": "孟菲斯设计/产品视觉性的深层结构——一个研究工业设计的视觉文化视角_鲍懿喜.md"
+    },
+    {
+      "id": "tahiti",
+      "title": "Tahiti 台灯",
+      "en": "Tahiti Lamp",
+      "type": "work",
+      "domain": "D1",
+      "brief": "索特萨斯1981年代表作，以鲜艳配色与拟人化造型标志孟菲斯语言。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "carlton",
+      "title": "Carlton 书架",
+      "en": "Carlton Bookcase",
+      "type": "work",
+      "domain": "D1",
+      "brief": "索特萨斯1981年作品，被视作孟菲斯最知名的家具符号。",
+      "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md"
+    },
+    {
+      "id": "founding",
+      "title": "孟菲斯成立（1981）",
+      "en": "Memphis Founded (1981)",
+      "type": "event",
+      "domain": "D1",
+      "brief": "1981年索特萨斯等人在米兰成立孟菲斯集团，成为后现代设计标志事件。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "dissolution",
+      "title": "孟菲斯解散（1987）",
+      "en": "Memphis Dissolved (1987)",
+      "type": "event",
+      "domain": "D1",
+      "brief": "1987年集团停止活动，但其形式语言持续影响后续设计。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "pub-aesthetics",
+      "title": "《“孟菲斯”设计的美学源流探析》",
+      "en": "Aesthetic Origins of Memphis",
+      "type": "publication",
+      "domain": "D1",
+      "brief": "唐霖、张夫也，文艺争鸣2022，CSSCI；系统梳理三条美学源流。",
+      "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md"
+    },
+    {
+      "id": "pub-sparke",
+      "title": "《孟菲斯，1981—1987年》",
+      "en": "Memphis 1981–1987",
+      "type": "publication",
+      "domain": "D1",
+      "brief": "斯帕克、汪芸，装饰2021，CSSCI；一手叙事与反思。",
+      "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md"
+    },
+    {
+      "id": "pub-critical",
+      "title": "《意大利的批判性设计》",
+      "en": "Italian Critical Design",
+      "type": "publication",
+      "domain": "D1",
+      "brief": "斯帕克、汪芸，装饰2016，CSSCI；批判性设计谱系。",
+      "source": "孟菲斯设计/意大利的批判性设计(1965-1985)_彭妮·斯帕克.md"
+    },
+    {
+      "id": "pub-sottsass",
+      "title": "《大众消费还是精英设计？》",
+      "en": "Mass Consumption or Elite Design?",
+      "type": "publication",
+      "domain": "D1",
+      "brief": "楚小庆，装饰2013，CSSCI；索特萨斯取向研究。",
+      "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md"
+    },
+    {
+      "id": "pub-kitsch",
+      "title": "《孟菲斯：40年媚俗与优雅》",
+      "en": "Memphis: 40 Years",
+      "type": "publication",
+      "domain": "D1",
+      "brief": "张明，装饰2021，CSSCI；历史评价的翻转。",
+      "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md"
+    },
+    {
+      "id": "app-poster",
+      "title": "海报设计应用",
+      "en": "Poster Design Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯色彩语言在商业海报中的迁移，强调撞色与几何构图。",
+      "source": "孟菲斯设计/孟菲斯色彩语言在现代商业海报中的应用研究_梁澄.md"
+    },
+    {
+      "id": "app-interior",
+      "title": "室内空间应用",
+      "en": "Interior Space Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯风格在室内装饰、儿童空间与商业空间中的运用。",
+      "source": "孟菲斯设计/孟菲斯风格元素在室内设计装饰中的应用_康悦.md"
+    },
+    {
+      "id": "app-ceramics",
+      "title": "陶瓷装饰应用",
+      "en": "Ceramic Decoration Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯语言在现代陶瓷装饰中的转译研究。",
+      "source": "孟菲斯设计/“孟菲斯”设计风格在现代陶瓷装饰中的应用_刘璐.md"
+    },
+    {
+      "id": "app-h5",
+      "title": "新媒体 H5 应用",
+      "en": "New Media H5 Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯风格在H5等新媒体界面中的动态化应用。",
+      "source": "孟菲斯设计/新媒体时代下“孟菲斯”风格的设计应用研究_张圆.md"
+    },
+    {
+      "id": "app-landscape",
+      "title": "景观表达应用",
+      "en": "Landscape Expression",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯风格与侗族文化符号结合的景观表达。",
+      "source": "孟菲斯设计/基于孟菲斯风格的三江程阳八寨侗族文化符号的景观表达研究_田凡超.md"
+    },
+    {
+      "id": "app-brand",
+      "title": "品牌形象应用",
+      "en": "Brand Identity Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "基于孟菲斯风格的食品／文创品牌形象设计。",
+      "source": "孟菲斯设计/基于孟菲斯风格的“其妙”休闲食品品牌形象设计应用研究_王奥翔.md"
+    },
+    {
+      "id": "app-leather",
+      "title": "皮革服装多元化应用",
+      "en": "Leather Garment Diversification",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "以孟菲斯风格为参照，讨论皮革服装设计在造型与色彩上的多元化路径。",
+      "source": "孟菲斯设计/从孟菲斯风格看皮革服装设计的多元化发展_史甜祎.md"
+    },
+    {
+      "id": "app-3d",
+      "title": "3D 视觉动效应用",
+      "en": "3D Motion Graphics Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "将孟菲斯的几何与配色语言转译为三维动态视觉，构成风格的时间维度延伸。",
+      "source": "孟菲斯设计/基于孟菲斯设计风格的3D视觉动效设计研究_张鑫乐.md"
+    },
+    {
+      "id": "app-kindergarten",
+      "title": "儿童室内空间色彩表达",
+      "en": "Color in Children's Interior",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "以乡镇幼儿园为例，检验孟菲斯高饱和色彩在儿童空间中的适用边界。",
+      "source": "孟菲斯设计/孟菲斯色彩在儿童室内空间的表达——以乡镇幼儿园为例_杨铭琬.md"
+    },
+    {
+      "id": "app-market",
+      "title": "创意市集设计应用",
+      "en": "Creative Market Design",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯风格在创意市集视觉与展陈系统中的场景化落地。",
+      "source": "孟菲斯设计/孟菲斯风格在创意市集设计中的应用_李周尧.md"
+    },
+    {
+      "id": "app-interior-peng",
+      "title": "室内空间应用（彭玲俐）",
+      "en": "Interior Space Application (Peng)",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "从空间界面与陈设角度讨论孟菲斯风格元素在室内空间中的组织方式。",
+      "source": "孟菲斯设计/孟菲斯风格在室内空间中的应用_彭玲俐.md"
+    },
+    {
+      "id": "app-interior-wang",
+      "title": "现代室内设计应用研究",
+      "en": "Modern Interior Design Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "以现代室内设计为对象，归纳孟菲斯风格元素的转译方法与适用条件。",
+      "source": "孟菲斯设计/孟菲斯风格在现代室内设计中的应用研究_王若颖.md"
+    },
+    {
+      "id": "app-leathergoods",
+      "title": "皮具设计应用",
+      "en": "Leather Goods Design Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯几何纹样与撞色在皮具产品上的图案化转译。",
+      "source": "孟菲斯设计/孟菲斯风格在皮具设计中的研究与应用_王媛.md"
+    },
+    {
+      "id": "app-redculture",
+      "title": "红色文化主题宣传画应用",
+      "en": "Red Culture Propaganda Poster",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "孟菲斯形式语言与武汉红色文化主题宣传画的结合，检验风格与本土叙事的兼容性。",
+      "source": "孟菲斯设计/孟菲斯风格武汉红色文化主题宣传画设计研究_余劲松.md"
+    },
+    {
+      "id": "app-culturalcreative",
+      "title": "文创产品设计应用",
+      "en": "Cultural Creative Product Design",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "以南昌“豫章好礼”为例，将孟菲斯风格用于地域文创产品的视觉开发。",
+      "source": "孟菲斯设计/孟菲斯风格的南昌“豫章好礼”文创产品设计应用研究_欧阳楷文.md"
+    },
+    {
+      "id": "app-packaging",
+      "title": "食品包装色彩应用",
+      "en": "Food Packaging Color Application",
+      "type": "procedure",
+      "domain": "D1",
+      "brief": "提取孟菲斯色彩元素用于食品包装，讨论高饱和配色对识别度的影响。",
+      "source": "孟菲斯设计/孟菲斯风格色彩元素在食品包装设计中的运用与研究_万金灵.md"
+    },
+    {
+      "id": "bauhaus",
+      "title": "包豪斯与现代主义",
+      "en": "Bauhaus & Modernism",
+      "type": "culture",
+      "domain": "D1",
+      "brief": "以功能决定论与“少即是多”为信条的现代主义设计传统，是孟菲斯明确反叛的参照系。",
+      "source": "孟菲斯设计/孟菲斯与包豪斯_花花小马.md"
+    }
+  ]
+}

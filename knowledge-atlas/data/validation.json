@@ -1,0 +1,112 @@
+{
+  "generated": "2026-12-08 20:31:10",
+  "authority": "build_graph.py 只读机械校验；机械通过不等于语义成立",
+  "summary": {
+    "ku_count": 51,
+    "rel_count": 63,
+    "predicate_count": 21,
+    "source_count": 25,
+    "evidence_count": 53,
+    "review_count": 63,
+    "status": {
+      "partially_verified": 2,
+      "source_backed": 47,
+      "unverified": 2
+    },
+    "evidence_quality": {
+      "exact": 39,
+      "contextual": 12,
+      "none": 2
+    },
+    "review": {
+      "supported": 61,
+      "pending": 2
+    }
+  },
+  "checks": [
+    {
+      "name": "无效关系端点",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "谓词越界（不在受控表）",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "端点类型不符",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "反向谓词未登记",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "缺证据知识元",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "状态越级/手填",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "来源路径缺失",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "文献零引用",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "KU→Topic 成员缺失",
+      "limit": 0,
+      "actual": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "关系判读未核准（pending）",
+      "limit": 0,
+      "actual": 2,
+      "passed": false,
+      "note": "如实标注：Tahiti / Carlton 相关边证据不足，保留 pending 不转正"
+    },
+    {
+      "name": "逐字原文缺失",
+      "limit": 0,
+      "actual": 2,
+      "passed": false,
+      "note": "如实标注：两件作品年份归属无逐字原文，状态降为 unverified"
+    },
+    {
+      "name": "宽匹配证据（需人工复核）",
+      "limit": 0,
+      "actual": 12,
+      "passed": false,
+      "note": "如实标注：上下文命中的引文可回访，但未精确匹配陈述关键词"
+    }
+  ]
+}
