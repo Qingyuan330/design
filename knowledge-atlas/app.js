@@ -25,8 +25,10 @@ const TYPE_CN = {
   culture:'文化', place:'地点', work:'作品', event:'事件', institution:'机构',
   family:'家族', political:'政治主体', civilization:'文明', building:'建筑', archive:'档案'
 };
-const DOMAIN_COLOR = { D1:'#24e6b0', D2:'#c98bff' };
-const DOMAIN_CN = { D1:'孟菲斯设计', D2:'宠物服饰设计' };
+// 领域配色与名称一律由数据派生，避免跨专题残留
+const DOMAIN_PALETTE = ['#24e6b0','#c98bff','#5db8ff','#ffb454'];
+const DOMAIN_COLOR = Object.fromEntries(G.domains.map((d,i)=>[d.id, DOMAIN_PALETTE[i%DOMAIN_PALETTE.length]]));
+const DOMAIN_CN = Object.fromEntries(G.domains.map(d=>[d.id, d.name]));
 
 /* ================= 总览 ================= */
 function renderOverview() {
@@ -121,12 +123,15 @@ function resize(){
 new ResizeObserver(resize).observe(stage);
 
 function topicKeys(id){
-  const m={T1:['孟菲斯','消费','1981','意大利'],T2:['源流','美学','法兰克福','现象','解构','批判'],
-    T3:['索特萨斯','消费','精英'],T4:['撞色','几何','材料','装饰','纹样','戏谑'],
-    T5:['海报','室内','陶瓷','H5','景观','应用','品牌'],T6:['情感','亲宠','诺曼'],
-    T7:['共生','协同','宠物犬'],T8:['中国风','浮世绘','国风','纹饰'],
-    T9:['物联网','智能','交互','数据'],T10:['植物染','材料','工艺','功能性'],
-    T11:['宠物经济','善因','微专业','市场']};
+  // 关键词仅覆盖本专题（孟菲斯设计）的 5 个 TOPIC，与 G.topics 一一对应
+  const m={
+    T1:['孟菲斯','消费','1981','意大利','成立','解散','米兰','包豪斯','现代主义'],
+    T2:['源流','美学','法兰克福','现象','解构','批判','后现代','波普','媚俗','视觉性'],
+    T3:['索特萨斯','消费','精英','取向','取向研究'],
+    T4:['撞色','几何','材料','装饰','纹样','戏谑','色彩','台灯','书架','高饱和'],
+    T5:['海报','室内','陶瓷','H5','景观','应用','品牌','皮革','3D','动效','儿童',
+        '幼儿园','市集','皮具','红色','宣传画','文创','包装','豫章','新媒体','空间']
+  };
   return m[id]||[];
 }
 function nodeVisible(n){
