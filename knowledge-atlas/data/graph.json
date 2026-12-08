@@ -204,7 +204,8 @@
       "brief": "孟菲斯创始人，从奥利维蒂时期的产品设计转向80年代的后现代探索；其50—80年代取向被解读为大众消费与精英设计之间的张力。",
       "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md",
       "evidence_status": "partially_verified",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2013
     },
     {
       "id": "sparke",
@@ -215,7 +216,8 @@
       "brief": "设计史学者，孟菲斯同时期观察者，提供一手叙事与意大利批判性设计的历史梳理。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "tanglin",
@@ -226,7 +228,8 @@
       "brief": "与张夫也共同梳理孟菲斯设计的三条美学源流。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "zhangfuye",
@@ -237,7 +240,8 @@
       "brief": "设计理论学者，参与孟菲斯美学源流研究。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "chuxiaoqing",
@@ -248,7 +252,8 @@
       "brief": "以索特萨斯为个案，分析其产品设计取向中的消费与精英张力。",
       "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2013
     },
     {
       "id": "lujinghua",
@@ -259,7 +264,8 @@
       "brief": "从消费主义视角研究1980年代意大利孟菲斯艺术。",
       "source": "孟菲斯设计/消费主义视域下1980年代意大利孟菲斯艺术研究_卢婧华.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "zhangming",
@@ -270,7 +276,8 @@
       "brief": "以“40年媚俗与优雅”概括孟菲斯的历史评价变迁。",
       "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "baoyixi",
@@ -281,7 +288,8 @@
       "brief": "从视觉文化视角研究工业设计的产品视觉性深层结构。",
       "source": "孟菲斯设计/产品视觉性的深层结构——一个研究工业设计的视觉文化视角_鲍懿喜.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "memphis-group",
@@ -292,7 +300,8 @@
       "brief": "1981年成立于米兰的设计师团体，以反现代主义的色彩、纹样与戏谑姿态介入后现代设计。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "partially_verified",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "italy",
@@ -303,7 +312,8 @@
       "brief": "孟菲斯兴起的地理与制度语境，70—80年代设计 Radical 运动与消费社会交织。",
       "source": "孟菲斯设计/意大利的批判性设计(1965-1985)_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2016
     },
     {
       "id": "milan",
@@ -314,7 +324,8 @@
       "brief": "孟菲斯集团成立与活动的城市，意大利设计产业中心。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "postmodernism",
@@ -325,7 +336,8 @@
       "brief": "孟菲斯所属的整体设计思潮，反对现代主义的功能决定论，转向符号、历史与多元。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "pop-design",
@@ -336,7 +348,8 @@
       "brief": "以大众文化、鲜艳色彩与消费符号为资源的60年代设计潮流，是孟菲斯的形式先导。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "consumerism80",
@@ -347,7 +360,8 @@
       "brief": "孟菲斯兴起的经济语境：消费繁荣、符号消费与设计的大众化。",
       "source": "孟菲斯设计/消费主义视域下1980年代意大利孟菲斯艺术研究_卢婧华.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "critical-design",
@@ -358,7 +372,8 @@
       "brief": "1965—1985年意大利设计中以批判姿态介入社会与消费议题的实践谱系。",
       "source": "孟菲斯设计/意大利的批判性设计(1965-1985)_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2016
     },
     {
       "id": "frankfurt",
@@ -369,7 +384,8 @@
       "brief": "唐霖等梳理的第一条美学源流，强调对文化工业与消费的批判。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "phenomenology",
@@ -380,7 +396,8 @@
       "brief": "唐霖等梳理的第二条源流，关注知觉经验与物的显现。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "deconstruction",
@@ -391,7 +408,8 @@
       "brief": "唐霖等梳理的第三条源流，松动现代主义的确定性与等级。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "kitsch-elegance",
@@ -402,7 +420,8 @@
       "brief": "张明用以描述孟菲斯四十年间评价从“媚俗”到“优雅”的翻转。",
       "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "elite-mass",
@@ -413,7 +432,8 @@
       "brief": "楚小庆分析索特萨斯产品取向的核心问题意识。",
       "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2013
     },
     {
       "id": "color-clash",
@@ -424,7 +444,8 @@
       "brief": "孟菲斯形式语言核心：以高纯度对比色打破现代主义的克制配色。",
       "source": "孟菲斯设计/孟菲斯色彩语言在海报设计中的运用_秦丽.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "geometric",
@@ -435,7 +456,8 @@
       "brief": "以点线面、方格、斑马纹等抽象几何作为装饰母题。",
       "source": "孟菲斯设计/孟菲斯色彩语言在现代商业海报中的应用研究_梁澄.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "unconventional-mat",
@@ -446,7 +468,8 @@
       "brief": "使用塑料层压板、金属箔等非传统材料，强调材料的感官与反讽。",
       "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "playful-ornament",
@@ -457,7 +480,8 @@
       "brief": "以幽默、反讽、游戏化的装饰挑战“少即是多”的信条。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "visual-structure",
@@ -468,7 +492,8 @@
       "brief": "鲍懿喜从视觉文化视角提出的产品视觉性分析框架。",
       "source": "孟菲斯设计/产品视觉性的深层结构——一个研究工业设计的视觉文化视角_鲍懿喜.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "tahiti",
@@ -479,7 +504,8 @@
       "brief": "索特萨斯1981年代表作，以鲜艳配色与拟人化造型标志孟菲斯语言。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "unverified",
-      "confidence": "low"
+      "confidence": "low",
+      "year": 2021
     },
     {
       "id": "carlton",
@@ -490,7 +516,8 @@
       "brief": "索特萨斯1981年作品，被视作孟菲斯最知名的家具符号。",
       "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md",
       "evidence_status": "unverified",
-      "confidence": "low"
+      "confidence": "low",
+      "year": 2021
     },
     {
       "id": "founding",
@@ -501,7 +528,8 @@
       "brief": "1981年索特萨斯等人在米兰成立孟菲斯集团，成为后现代设计标志事件。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "dissolution",
@@ -512,7 +540,8 @@
       "brief": "1987年集团停止活动，但其形式语言持续影响后续设计。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "pub-aesthetics",
@@ -523,7 +552,8 @@
       "brief": "唐霖、张夫也，文艺争鸣2022，CSSCI；系统梳理三条美学源流。",
       "source": "孟菲斯设计/“孟菲斯”设计的美学源流探析_唐霖.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "pub-sparke",
@@ -534,7 +564,8 @@
       "brief": "斯帕克、汪芸，装饰2021，CSSCI；一手叙事与反思。",
       "source": "孟菲斯设计/孟菲斯,1981—1987年_一些文字与反思_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "pub-critical",
@@ -545,7 +576,8 @@
       "brief": "斯帕克、汪芸，装饰2016，CSSCI；批判性设计谱系。",
       "source": "孟菲斯设计/意大利的批判性设计(1965-1985)_彭妮·斯帕克.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2016
     },
     {
       "id": "pub-sottsass",
@@ -556,7 +588,8 @@
       "brief": "楚小庆，装饰2013，CSSCI；索特萨斯取向研究。",
       "source": "孟菲斯设计/大众消费还是精英设计_——索特萨斯20世纪50至80年代的产品设计取向_楚小庆.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2013
     },
     {
       "id": "pub-kitsch",
@@ -567,7 +600,8 @@
       "brief": "张明，装饰2021，CSSCI；历史评价的翻转。",
       "source": "孟菲斯设计/孟菲斯：40年媚俗与优雅_张明.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "app-poster",
@@ -578,7 +612,8 @@
       "brief": "孟菲斯色彩语言在商业海报中的迁移，强调撞色与几何构图。",
       "source": "孟菲斯设计/孟菲斯色彩语言在现代商业海报中的应用研究_梁澄.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "app-interior",
@@ -589,7 +624,8 @@
       "brief": "孟菲斯风格在室内装饰、儿童空间与商业空间中的运用。",
       "source": "孟菲斯设计/孟菲斯风格元素在室内设计装饰中的应用_康悦.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2016
     },
     {
       "id": "app-ceramics",
@@ -600,7 +636,8 @@
       "brief": "孟菲斯语言在现代陶瓷装饰中的转译研究。",
       "source": "孟菲斯设计/“孟菲斯”设计风格在现代陶瓷装饰中的应用_刘璐.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "app-h5",
@@ -611,7 +648,8 @@
       "brief": "孟菲斯风格在H5等新媒体界面中的动态化应用。",
       "source": "孟菲斯设计/新媒体时代下“孟菲斯”风格的设计应用研究_张圆.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "app-landscape",
@@ -622,7 +660,8 @@
       "brief": "孟菲斯风格与侗族文化符号结合的景观表达。",
       "source": "孟菲斯设计/基于孟菲斯风格的三江程阳八寨侗族文化符号的景观表达研究_田凡超.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "app-brand",
@@ -633,7 +672,8 @@
       "brief": "基于孟菲斯风格的食品／文创品牌形象设计。",
       "source": "孟菲斯设计/基于孟菲斯风格的“其妙”休闲食品品牌形象设计应用研究_王奥翔.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "norman",
@@ -644,7 +684,8 @@
       "brief": "情感化设计三层次理论（本能／行为／反思）提出者，被宠物智能服饰研究用作理论基础。",
       "source": "基于情感化需求的宠物智能服饰设计-宋媛瑞禄书果于宛齐.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2026
     },
     {
       "id": "tianyaohui",
@@ -655,7 +696,8 @@
       "brief": "提出基于物联网的新型智能宠物服饰设计方案。",
       "source": "宠物智能服饰交互设计创新-田耀辉王千沈凯译黎心蕾.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "shenyanping",
@@ -666,7 +708,8 @@
       "brief": "硕士论文研究亲宠服装的情感化设计。",
       "source": "亲宠服装情感化设计研究_申炎平.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "luroufeng",
@@ -677,7 +720,8 @@
       "brief": "研究植物染在宠物狗服装中的应用。",
       "source": "植物染在宠物狗服装设计中的应用_陆柔峰.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "qusiyu",
@@ -688,7 +732,8 @@
       "brief": "从日本浮世绘猫画分析宠物服饰审美特征。",
       "source": "日本浮世绘艺术中猫服饰的审美特征探析_屈思雨.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "sunyufang",
@@ -699,7 +744,8 @@
       "brief": "探讨亲宠服装概念与情感表达。",
       "source": "浅谈“亲宠”服装设计_孙玉芳.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "renyiwen",
@@ -710,7 +756,8 @@
       "brief": "研究善因营销对宠物服装消费者认知与购买意愿的影响。",
       "source": "善因营销对宠物服装消费者品牌认知和购买意愿影响研究-任艺文.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "husuifang",
@@ -721,7 +768,8 @@
       "brief": "探索宠物服饰微专业建设与产学研融合。",
       "source": "数智时代高校微专业建设探索与实践——以“宠物服饰及周边产品设计”微专业为例-胡穗芳.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "emotional-design",
@@ -732,7 +780,8 @@
       "brief": "以本能／行为／反思三层次组织设计，强调情感而非仅功能。",
       "source": "基于情感化需求的宠物智能服饰设计-宋媛瑞禄书果于宛齐.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2026
     },
     {
       "id": "symbiosis",
@@ -743,7 +792,8 @@
       "brief": "以人与宠物共生关系为设计出发点，强调双方的福祉。",
       "source": "基于共生理念的宠物犬亲宠服装设计研究-郭子月.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "human-pet",
@@ -754,7 +804,8 @@
       "brief": "从人与宠物共同活动场景出发设计功能性服饰。",
       "source": "人宠协同视角下的功能性宠物服饰设计——以宠物犬风雨衣为例-黄柠一戴伟芳程文莉.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "companion-econ",
@@ -765,7 +816,8 @@
       "brief": "独居人群增长推动宠物从“饲养”转向“情感陪伴”的经济形态。",
       "source": "宠物智能服饰交互设计创新-田耀辉王千沈凯译黎心蕾.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "cause-marketing",
@@ -776,7 +828,8 @@
       "brief": "将公益议题与品牌营销结合，影响消费者品牌认知与购买意愿。",
       "source": "善因营销对宠物服装消费者品牌认知和购买意愿影响研究-任艺文.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "pet-economy",
@@ -787,7 +840,8 @@
       "brief": "由养宠人群扩大与消费升级驱动的新兴市场，智能用品为增长点。",
       "source": "宠物智能服饰交互设计创新-田耀辉王千沈凯译黎心蕾.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "qinchong",
@@ -798,7 +852,8 @@
       "brief": "以人与宠物和谐关系的情感表达为核心、以舒适为设计基础的服装形式。",
       "source": "浅谈“亲宠”服装设计_孙玉芳.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "smart-pet",
@@ -809,7 +864,8 @@
       "brief": "基于物联网，监测宠物运动、睡眠、饮水等数据并可视化反馈的服饰。",
       "source": "宠物智能服饰交互设计创新-田耀辉王千沈凯译黎心蕾.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "plant-dye",
@@ -820,7 +876,8 @@
       "brief": "以植物染料进行宠物服装染色的工艺，强调安全与可持续。",
       "source": "植物染在宠物狗服装设计中的应用_陆柔峰.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "chinoiserie",
@@ -831,7 +888,8 @@
       "brief": "17—18世纪欧洲对中国趣味的想象与再创造，被转译进当代宠物纺织品。",
       "source": "17—18世纪欧洲“中国风Chinoiserie”在当代宠物纺织品设计中的应用-魏佩姗.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2026
     },
     {
       "id": "ukiyoe-cat",
@@ -842,7 +900,8 @@
       "brief": "日本浮世绘猫画中的服饰款式、色彩与纹饰，作为宠物服饰审美资源。",
       "source": "日本浮世绘艺术中猫服饰的审美特征探析_屈思雨.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "guofeng",
@@ -853,7 +912,8 @@
       "brief": "中国传统文化符号在现代服装与亲宠服饰中的创新性应用。",
       "source": "国风元素在亲宠服装服饰上的应用与创新研究-孔钟媛.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "functional-pet",
@@ -864,7 +924,8 @@
       "brief": "以风雨衣等具体场景为导向、兼顾宠物活动需求的设计。",
       "source": "人宠协同视角下的功能性宠物服饰设计——以宠物犬风雨衣为例-黄柠一戴伟芳程文莉.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "micro-major",
@@ -875,7 +936,8 @@
       "brief": "高校围绕产业需求设置的短周期、模块化人才培养单元。",
       "source": "数智时代高校微专业建设探索与实践——以“宠物服饰及周边产品设计”微专业为例-胡穗芳.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "iot",
@@ -886,7 +948,8 @@
       "brief": "智能宠物服饰的数据采集与传输基础技术。",
       "source": "宠物智能服饰交互设计创新-田耀辉王千沈凯译黎心蕾.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "ai-design",
@@ -897,7 +960,8 @@
       "brief": "被用于宠物服装设计中的辅助生成与决策技术。",
       "source": "人工智能在宠物服装设计中的应用研究-孔祥金.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "comfort",
@@ -908,7 +972,8 @@
       "brief": "亲宠服装以舒适为设计基础的原则。",
       "source": "浅谈“亲宠”服装设计_孙玉芳.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "pub-emotional",
@@ -919,7 +984,8 @@
       "brief": "申炎平硕士论文，系统研究亲宠服装情感化设计。",
       "source": "亲宠服装情感化设计研究_申炎平.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "pub-smart",
@@ -930,7 +996,8 @@
       "brief": "田耀辉等，商业消费；提出物联网智能服饰方案。",
       "source": "宠物智能服饰交互设计创新-田耀辉王千沈凯译黎心蕾.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2021
     },
     {
       "id": "pub-plantdye",
@@ -941,7 +1008,8 @@
       "brief": "陆柔峰，植物染工艺研究。",
       "source": "植物染在宠物狗服装设计中的应用_陆柔峰.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2014
     },
     {
       "id": "pub-ukiyoe",
@@ -952,7 +1020,8 @@
       "brief": "屈思雨，宠物服饰审美资源研究。",
       "source": "日本浮世绘艺术中猫服饰的审美特征探析_屈思雨.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2024
     },
     {
       "id": "pub-symbiosis",
@@ -963,7 +1032,8 @@
       "brief": "郭子月硕士论文，共生理念设计研究。",
       "source": "基于共生理念的宠物犬亲宠服装设计研究-郭子月.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2025
     },
     {
       "id": "pub-chinoiserie",
@@ -974,7 +1044,8 @@
       "brief": "魏佩姗，跨文化元素转译研究。",
       "source": "17—18世纪欧洲“中国风Chinoiserie”在当代宠物纺织品设计中的应用-魏佩姗.md",
       "evidence_status": "source_backed",
-      "confidence": "medium"
+      "confidence": "medium",
+      "year": 2026
     }
   ],
   "links": [

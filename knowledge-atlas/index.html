@@ -3,152 +3,261 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#030D19">
-<title>设计知识元工作台 · Design Knowledge Unit Atlas</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23071423'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2335d9ff'/%3E%3Ccircle cx='7' cy='9' r='2' fill='%23e56ed8'/%3E%3Ccircle cx='25' cy='8' r='2' fill='%2332e3bc'/%3E%3Ccircle cx='24' cy='25' r='2' fill='%23f4c768'/%3E%3Cpath d='M16 16L7 9M16 16L25 8M16 16L24 25' stroke='%23284b63' stroke-width='1.2'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#050c14">
+<title>设计知识蒸馏工作台 · KNOWLEDGE DISTILLATION</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23071423'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%2324e6b0'/%3E%3Ccircle cx='7' cy='9' r='1.8' fill='%235db8ff'/%3E%3Ccircle cx='25' cy='8' r='1.8' fill='%23c98bff'/%3E%3Ccircle cx='24' cy='25' r='1.8' fill='%23ffb454'/%3E%3Cpath d='M16 16L7 9M16 16L25 8M16 16L24 25' stroke='%232a6b60' stroke-width='1'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="app">
 
-  <!-- Header -->
+  <!-- ============ HEADER ============ -->
   <header class="hdr">
     <div class="brand">
-      <svg class="brand-mark" width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="2.4" fill="currentColor"/><circle cx="4.5" cy="6" r="1.6" fill="#e56ed8"/><circle cx="19.5" cy="5" r="1.6" fill="#32e3bc"/><circle cx="19" cy="19" r="1.6" fill="#f4c768"/><path d="M12 12L4.5 6M12 12L19.5 5M12 12L19 19" stroke="#2d5a75" stroke-width="1.2"/></svg>
-      <span><b>知识元工作台</b><small>KNOWLEDGE UNIT ATLAS</small></span>
+      <div class="brand-mark">KD</div>
+      <span class="brand-txt"><b>设计知识蒸馏工作台</b><small>KNOWLEDGE DISTILLATION · V1.0</small></span>
     </div>
-    <nav class="nav-tabs" id="navTabs">
-      <button class="nav-tab on" data-view="graph">总览 OVERVIEW</button>
-      <button class="nav-tab" data-view="units">知识元 UNITS</button>
-      <button class="nav-tab" data-view="structure">结构 STRUCTURE</button>
-      <button class="nav-tab" data-view="sources">文献 SOURCES</button>
+    <nav class="nav" id="nav">
+      <button class="nav-tab on" data-view="overview">总览<small>OVERVIEW</small></button>
+      <button class="nav-tab" data-view="graph">知识元图谱<small>GRAPH</small></button>
+      <button class="nav-tab" data-view="workflow">运行工作流<small>WORKFLOW</small></button>
+      <button class="nav-tab" data-view="archive">运行记录<small>ARCHIVE</small></button>
+      <button class="nav-tab" data-view="structure">知识结构<small>STRUCTURE</small></button>
+      <button class="nav-tab" data-view="sources">来源登记<small>SOURCES</small></button>
+      <button class="nav-tab" data-view="method">标准与门槛<small>METHOD</small></button>
     </nav>
     <div class="hdr-right">
-      <span class="badge live">● LOCAL DEMO</span>
-      <button class="btn" id="btnHelp">使用说明</button>
-      <button class="btn primary" id="btnPlay"><svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor"><path d="M2 1l9 5-9 5z"/></svg><span>巡游演示</span></button>
+      <span class="hud"><i class="dotg"></i><b id="hudKu">71</b> KU <em>·</em> <b id="hudRel">81</b> REL</span>
+      <button class="btn icon" id="btnHelp" title="使用说明">?</button>
     </div>
   </header>
 
-  <!-- Heading -->
-  <section class="heading">
-    <div class="h-num" id="hNum">01 /</div>
-    <div class="h-titles">
-      <h1 id="hTitle">设计知识元图谱</h1>
-      <div class="en" id="hEn">KNOWLEDGE UNIT ATLAS · QINGYUAN330/DESIGN</div>
-      <p id="hDesc">从 46 篇设计研究文献中蒸馏出的知识元，按证据与关系连成一张可探索的网。</p>
-    </div>
-    <div class="h-actions">
-      <div class="seg" id="domainSeg">
-        <button class="on" data-domain="all">全部</button>
-        <button data-domain="D1">孟菲斯</button>
-        <button data-domain="D2">宠物服饰</button>
-      </div>
-      <div class="seg" id="layerSeg">
-        <button class="on" data-layer="0">散点</button>
-        <button data-layer="1">主题</button>
-        <button data-layer="2">领域</button>
-      </div>
-      <button class="btn icon" id="btnFit" title="适配全图 (F)"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4"/></svg></button>
-    </div>
-  </section>
+  <!-- ============ VIEWS ============ -->
+  <main class="views">
 
-  <!-- Main -->
-  <main class="main">
-    <!-- Rail -->
-    <aside class="rail" id="rail">
-      <div class="rail-group">
-        <div class="rail-label">知识元类型 / TYPES</div>
-        <div id="typeList"></div>
-      </div>
-      <div class="rail-group">
-        <div class="rail-label">主题 TOPICS</div>
-        <div id="topicList"></div>
-      </div>
-      <div class="rail-stat" id="railStat"></div>
-    </aside>
+    <!-- ---------- 总览 OVERVIEW ---------- -->
+    <section class="view on" id="view-overview">
+      <div class="page">
+        <div class="eyebrow accent">HUMANITIES KNOWLEDGE DISTILLATION SYSTEM</div>
+        <h1 class="hero">把 <span id="ovSrc">46</span> 篇文献，读成一张<br><span class="grad">可追溯的知识网络</span></h1>
+        <p class="lead">以 GitHub 仓库 <b>Qingyuan330/design</b> 的文献 Markdown 为来源，遵循《知识蒸馏系统搭建手册》：<b>Agent 做语义</b>（分类、准入、建卡、证据、判断、发现），<b>脚本做机械</b>（校验、索引、统计、图谱）。知识元之间连关系，关系再涌现主题结构。</p>
+        <div class="chips">
+          <span class="chip">来源 <b id="chipSrc">46</b> 篇</span>
+          <span class="chip">知识元 <b id="chipKu">71</b> 个</span>
+          <span class="chip">关系 <b id="chipRel">81</b> 条</span>
+          <span class="chip">年份跨度 <b id="chipYear">2013—2026</b></span>
+          <span class="chip chip-g">门槛 <b>机械校验</b></span>
+        </div>
 
-    <!-- Stage -->
-    <section class="stage" id="stage">
-      <canvas id="graph"></canvas>
-      <div class="stage-tl">
-        <div class="eyebrow" id="stageKicker">EXPLORE CANVAS · 71 NODES</div>
-        <h2 id="stageTitle">阅读一张知识元之间的网</h2>
-        <p id="stageHint">拖动节点 · 滚轮缩放 · 单击查看详情 · 空格键暂停巡游</p>
+        <div class="stat-row" id="statRow"></div>
+
+        <div class="sec-head">
+          <h2>蒸馏流水线 <span>9 LAYERS · 语义与机械分离</span></h2>
+          <button class="lnk" id="ovToFlow">查看运行时工作流 →</button>
+        </div>
+        <div class="pipe-grid" id="pipeGrid"></div>
+
+        <div class="sec-head"><h2>两大问题域 <span>DOMAINS</span></h2></div>
+        <div class="domain-grid" id="domainGrid"></div>
       </div>
-      <div class="stage-tr">
-        <button class="mini-btn" id="btnZoomIn" title="放大">+</button>
-        <button class="mini-btn" id="btnZoomOut" title="缩小">−</button>
-        <button class="mini-btn" id="btnReset" title="重置视图">↺</button>
-      </div>
-      <div class="legend" id="legend"></div>
-      <div class="zoom-ind" id="zoomInd">100%</div>
-      <div class="tip" id="tip"></div>
     </section>
 
-    <!-- Aside -->
-    <aside class="aside" id="aside">
-      <div class="aside-empty">
-        <svg width="42" height="42" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="21" cy="21" r="3.5"/><circle cx="8" cy="10" r="2.5"/><circle cx="34" cy="11" r="2.5"/><circle cx="33" cy="33" r="2.5"/><circle cx="9" cy="32" r="2.5"/><path d="M21 21L8 10M21 21L34 11M21 21L33 33M21 21L9 32" stroke-dasharray="2 3"/></svg>
-        <h3>点击任一知识元</h3>
-        <p>查看它的类型、来源文献、证据状态<br>以及它与其它知识元的关系</p>
+    <!-- ---------- 知识元图谱 GRAPH ---------- -->
+    <section class="view" id="view-graph">
+      <div class="graph-bar">
+        <div class="gb-left">
+          <span class="gb-stat">节点 <b id="gNode">71</b></span>
+          <span class="gb-stat">关系 <b id="gRel">81</b></span>
+          <span class="gb-sep"></span>
+          <span class="gb-filter">全部类型</span>
+          <div class="seg" id="domainSeg">
+            <button class="on" data-domain="all">全部</button>
+            <button data-domain="D1">孟菲斯</button>
+            <button data-domain="D2">宠物服饰</button>
+          </div>
+        </div>
+        <div class="gb-right">
+          <input class="gsearch" id="gSearch" placeholder="⌕ 检索知识元…">
+          <div class="zoom">
+            <button class="mini" id="btnZoomOut" title="缩小">−</button>
+            <span id="zoomInd">100%</span>
+            <button class="mini" id="btnZoomIn" title="放大">+</button>
+            <button class="mini" id="btnFit" title="适配全图">⛶</button>
+          </div>
+        </div>
       </div>
-    </aside>
+
+      <div class="graph-body">
+        <aside class="rail" id="rail">
+          <div class="rail-label">知识元类型 / TYPES</div>
+          <div id="typeList"></div>
+          <div class="rail-label mt">主题 / TOPICS</div>
+          <div id="topicList"></div>
+          <div class="rail-note">连接语义：受控谓词<br>禁止 related_to 泛关联</div>
+        </aside>
+
+        <section class="stage" id="stage">
+          <canvas id="graph"></canvas>
+          <div class="stage-tag">SCATTER · FORCE-DIRECTED · LIVE</div>
+          <div class="tip" id="tip"></div>
+          <div class="evo-badge" id="evoBadge">2026<span>累计展现 71 个知识元，81 条关系</span></div>
+        </section>
+
+        <aside class="aside" id="aside">
+          <div class="aside-empty">
+            <svg width="42" height="42" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="21" cy="21" r="3.5"/><circle cx="8" cy="10" r="2.4"/><circle cx="34" cy="11" r="2.4"/><circle cx="33" cy="33" r="2.4"/><circle cx="9" cy="32" r="2.4"/><path d="M21 21L8 10M21 21L34 11M21 21L33 33M21 21L9 32" stroke-dasharray="2 3"/></svg>
+            <h3>点击任一知识元</h3><p>查看类型、来源文献、证据状态<br>以及它与其它知识元的关系</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="timeline">
+        <button class="play" id="btnEvo" title="播放演化">▶</button>
+        <span class="tl-year" id="tlYear">2026</span>
+        <div class="tl-track" id="tlTrack">
+          <div class="tl-fill" id="tlFill"></div>
+          <div class="tl-knob" id="tlKnob"></div>
+        </div>
+        <span class="tl-cnt" id="tlCount">已展现 71 / 71 个知识元</span>
+        <button class="tl-reset" id="tlReset">复位</button>
+      </div>
+    </section>
+
+    <!-- ---------- 运行工作流 WORKFLOW ---------- -->
+    <section class="view" id="view-workflow">
+      <div class="wf-head">
+        <div>
+          <div class="eyebrow accent">运行时状态工作流</div>
+          <div class="wf-sub">KNOWLEDGE BASE DRIVEN · <b id="wfMeta">46 SOURCES / 71 KU / 81 RELATIONS</b></div>
+        </div>
+        <div class="wf-ctrl">
+          <button class="wfb primary" id="wfPlay">▶ 播放</button>
+          <button class="wfb" id="wfReset">↺ 复位</button>
+          <button class="wfb" id="wfStep">单步 →</button>
+          <span class="state-chip" id="wfState">IDLE</span>
+          <div class="zoom">
+            <button class="mini" id="wfZoomOut">−</button><span id="wfZoom">80%</span><button class="mini" id="wfZoomIn">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="wf-body">
+        <div class="wf-canvas-wrap" id="wfWrap">
+          <canvas id="wfCanvas"></canvas>
+          <div class="wf-legend" id="wfLegend"></div>
+        </div>
+        <aside class="wf-detail" id="wfDetail">
+          <div class="wd-empty">
+            <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.1"><rect x="3" y="6" width="13" height="7" rx="1"/><rect x="22" y="6" width="13" height="7" rx="1"/><rect x="3" y="25" width="13" height="7" rx="1"/><rect x="22" y="25" width="13" height="7" rx="1"/><path d="M16 9.5h6M9.5 13v12h3M28.5 13v12h-3" stroke-dasharray="2 2"/></svg>
+            <h3>点击节点查看状态</h3><p>字段、取值与含义<br>状态机的当前数据</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ---------- 运行记录 ARCHIVE ---------- -->
+    <section class="view" id="view-archive">
+      <div class="page">
+        <div class="eyebrow accent">ARCHIVE · RUN LOG</div>
+        <h1 class="page-title">运行记录</h1>
+        <p class="lead-sm">蒸馏流水线的每一次机械动作与语义判断都会留痕。以下为最近一次完整构建的运行日志。</p>
+        <div class="arc-tools">
+          <div class="seg" id="arcFilter"><button class="on" data-lv="all">全部</button><button data-lv="OK">OK</button><button data-lv="WARN">WARN</button><button data-lv="INFO">INFO</button></div>
+          <span class="arc-count" id="arcCount">9 条记录</span>
+        </div>
+        <div class="archive" id="archiveList"></div>
+
+        <div class="sec-head"><h2>运行摘要 <span>SUMMARY</span></h2></div>
+        <div class="arc-summary" id="arcSummary"></div>
+      </div>
+    </section>
+
+    <!-- ---------- 知识结构 STRUCTURE ---------- -->
+    <section class="view" id="view-structure">
+      <div class="page">
+        <div class="eyebrow accent">KU → TOPIC → THEME → DIMENSION → DOMAIN</div>
+        <h1 class="page-title">知识结构</h1>
+        <div class="layer-chain" id="layerChain"></div>
+        <div class="notice">结构由知识元逐层涌现，多对多网状：一个知识元可属于多个 Topic；层级重叠交叉，不是排他树。点击下方任一知识元可跳到图谱查看。</div>
+        <div id="structureBody"></div>
+      </div>
+    </section>
+
+    <!-- ---------- 来源登记 SOURCES ---------- -->
+    <section class="view" id="view-sources">
+      <div class="page">
+        <div class="eyebrow accent">SOURCE REGISTRY · TRACEABLE EVIDENCE</div>
+        <h1 class="page-title">来源登记</h1>
+        <p class="lead-sm">每个知识元都附带可回访的文献，证据状态由来源派生而非手填。单源封顶 <code>source_backed</code>，外部核实仅人工盖章。</p>
+        <div class="src-tools">
+          <input class="gsearch" id="srcSearch" placeholder="⌕ 检索文献…">
+          <div class="seg" id="srcDomain"><button class="on" data-domain="all">全部</button><button data-domain="D1">孟菲斯</button><button data-domain="D2">宠物服饰</button></div>
+          <span class="arc-count" id="srcCount">46 篇</span>
+        </div>
+        <div class="src-table" id="srcTable"></div>
+      </div>
+    </section>
+
+    <!-- ---------- 标准与门槛 METHOD ---------- -->
+    <section class="view" id="view-method">
+      <div class="page">
+        <div class="eyebrow accent">RULES · EVIDENCE · QUALITY GATE</div>
+        <h1 class="page-title">标准与门槛</h1>
+        <p class="lead-sm">语义判断有契约，机械校验有门槛。所有规则来自《知识蒸馏系统搭建手册》，确保知识元可追溯、关系不泛滥、状态不越级。</p>
+        <div class="method-grid">
+          <div class="mcard">
+            <div class="mc-head"><span class="mc-n">01</span><h3>分类判定顺序</h3><small>CLASSIFICATION</small></div>
+            <ul id="mClass"></ul>
+          </div>
+          <div class="mcard">
+            <div class="mc-head"><span class="mc-n">02</span><h3>证据与状态派生</h3><small>EVIDENCE</small></div>
+            <ul id="mEvidence"></ul>
+          </div>
+          <div class="mcard">
+            <div class="mc-head"><span class="mc-n">03</span><h3>关系门槛</h3><small>RELATION GATE</small></div>
+            <ul id="mRelation"></ul>
+          </div>
+          <div class="mcard">
+            <div class="mc-head"><span class="mc-n">04</span><h3>质量门槛结果</h3><small>QUALITY GATE</small></div>
+            <div id="mQuality"></div>
+            <div class="gate-pass">✓ 机械检查通过（查出轴 0）</div>
+            <p class="gate-note">注：机械检查只表示格式与形状合法，不代表语义真实。部分证据为单源，已如实标为 source_backed。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <!-- Dock -->
-  <section class="dock" id="dock">
-    <div class="dock-tabs" id="dockTabs">
-      <button class="dock-tab on" data-dock="log">运行日志 <span class="c">LOG</span></button>
-      <button class="dock-tab" data-dock="sources">文献来源 <span class="c" id="srcCount">46</span></button>
-      <button class="dock-tab" data-dock="stats">结构统计 <span class="c">STATS</span></button>
-      <button class="dock-toggle" id="dockToggle">收起 ▾</button>
-    </div>
-    <div class="dock-body">
-      <div class="dock-panel on" id="dock-log"></div>
-      <div class="dock-panel" id="dock-sources"></div>
-      <div class="dock-panel" id="dock-stats"></div>
-    </div>
-  </section>
-
-  <!-- Footer -->
   <footer class="foot">
     <span class="ok">● 数据就绪</span>
     <span id="footCount">71 KU · 81 EDGES</span>
-    <span class="right"><span>拖动平移</span><span>滚轮缩放</span><span>Shift 框选</span><span>⌘ K 定位</span></span>
+    <span class="foot-right"><span>拖动平移</span><span>滚轮缩放</span><span>Shift 框选</span><span>⌘K 定位</span></span>
   </footer>
 </div>
 
-<!-- Help modal -->
-<div class="overlay" id="overlay">
-  <div class="modal">
-    <button class="modal-close" id="modalClose">×</button>
-    <h2>看见知识元之间的连接</h2>
-    <div class="sub">HOW TO USE · 知识元工作台</div>
-    <p>这张图从 <b id="helpSrc">46</b> 篇设计研究文献中蒸馏出 <b id="helpKu">71</b> 个知识元，按《知识蒸馏系统搭建手册》的语义契约记录类型、证据与关系。所有内容来自本地数据，不连接外部服务。</p>
-    <h3>探索画布</h3>
-    <ul>
-      <li>拖动空白平移；滚轮缩放；单击节点查看卡片</li>
-      <li>拖住节点可重新布局；双击节点在侧栏锁定详情</li>
-      <li>Shift 拖动框选多个节点，聚焦其关系子网</li>
-      <li>「巡游演示」依次点亮知识元，观察关系如何展开</li>
-    </ul>
-    <h3>筛选与层级</h3>
-    <ul>
-      <li>顶部按领域切换：全部 / 孟菲斯 / 宠物服饰</li>
-      <li>「散点 / 主题 / 领域」切换聚合层级</li>
-      <li>左侧按类型或主题过滤；⌘ K 快速定位</li>
-    </ul>
-    <h3>关于数据</h3>
-    <div class="kv"><b>来源</b><span>Qingyuan330/design 文献知识库</span></div>
-    <div class="kv"><b>类型</b><span>15 类知识元契约（本库出现 10 类）</span></div>
-    <div class="kv"><b>证据</b><span>每个知识元附带可回访的文献文件</span></div>
-    <div class="kv"><b>边界</b><span>状态为 source_backed 等，未做独立核实</span></div>
-  </div>
-</div>
+<!-- Help -->
+<div class="overlay" id="overlay"><div class="modal">
+  <button class="modal-close" id="modalClose">×</button>
+  <h2>看见知识元之间的连接</h2><div class="sub">HOW TO USE · 设计知识蒸馏工作台</div>
+  <p>本工作台从 <b id="helpSrc">46</b> 篇设计研究文献中蒸馏出 <b id="helpKu">71</b> 个知识元、<b id="helpRel">81</b> 条关系，遵循《知识蒸馏系统搭建手册》的语义契约。纯本地数据，不连接外部服务。</p>
+  <h3>七个模块</h3>
+  <ul>
+    <li><b>总览</b>：系统规模、9 层蒸馏流水线、两大问题域</li>
+    <li><b>知识元图谱</b>：散点力导向图，拖拽/缩放/筛选/年份演化</li>
+    <li><b>运行工作流</b>：节点式状态机，播放/复位/单步观察数据流</li>
+    <li><b>运行记录 / 知识结构 / 来源登记 / 标准与门槛</b>：可追溯性支撑</li>
+  </ul>
+  <h3>图谱操作</h3>
+  <ul>
+    <li>拖动空白平移；滚轮缩放；单击节点查看卡片；拖动节点重排</li>
+    <li>Shift 拖动框选；⌘K 定位知识元；底部时间轴逐年回放</li>
+  </ul>
+  <div class="kv"><b>来源</b><span>Qingyuan330/design 文献知识库</span></div>
+  <div class="kv"><b>边界</b><span>状态 source_backed 等，未做独立核实</span></div>
+</div></div>
 
-<div class="search" style="display:none"><input id="quickInput"></div>
 <script src="data/graph-data.js"></script>
+<script src="data/system-data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

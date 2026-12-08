@@ -1,0 +1,853 @@
+{
+  "meta": {
+    "title": "设计知识蒸馏工作台",
+    "subtitle": "KNOWLEDGE DISTILLATION · V1.0",
+    "source_count": 46,
+    "ku_count": 71,
+    "rel_count": 81,
+    "topic_count": 11,
+    "theme_count": 8,
+    "dimension_count": 6,
+    "domain_count": 2,
+    "year_min": 2013,
+    "year_max": 2026
+  },
+  "pipeline": [
+    {
+      "step": 1,
+      "en": "SOURCE REGISTRY",
+      "name": "来源登记",
+      "desc": "确认文献来源与许可边界，登记仓库 Markdown 清单。",
+      "agent": "脚本机械",
+      "items": [
+        [
+          "输入",
+          "GitHub 仓库 Markdown"
+        ],
+        [
+          "动作",
+          "枚举/去重/校验存在"
+        ],
+        [
+          "产出",
+          "来源台账"
+        ]
+      ],
+      "count": 46
+    },
+    {
+      "step": 2,
+      "en": "CONVERSION",
+      "name": "转换检查",
+      "desc": "识别 CAJ/PDF 内核，转写为 Markdown，检查正文完整性。",
+      "agent": "脚本机械",
+      "items": [
+        [
+          "输入",
+          "CAJ / PDF"
+        ],
+        [
+          "动作",
+          "格式识别/转写/清洗"
+        ],
+        [
+          "产出",
+          "可检索正文"
+        ]
+      ],
+      "count": 46
+    },
+    {
+      "step": 3,
+      "en": "READING",
+      "name": "阅读提取",
+      "desc": "通读全文，摘出可定义术语、一次性事件、可重复工序与人物。",
+      "agent": "Agent 语义",
+      "items": [
+        [
+          "输入",
+          "正文"
+        ],
+        [
+          "动作",
+          "通读/摘录/query"
+        ],
+        [
+          "产出",
+          "候选池"
+        ]
+      ],
+      "count": 120
+    },
+    {
+      "step": 4,
+      "en": "CLASSIFY",
+      "name": "分类准入",
+      "desc": "按 15 类知识元契约判定类型，一词可定义→术语，多术语思想→概念。",
+      "agent": "Agent 语义",
+      "items": [
+        [
+          "输入",
+          "候选池"
+        ],
+        [
+          "动作",
+          "分类判定/准入门槛"
+        ],
+        [
+          "产出",
+          "类型化 KU"
+        ]
+      ],
+      "count": 71
+    },
+    {
+      "step": 5,
+      "en": "CARDING",
+      "name": "建卡与证据",
+      "desc": "一事一卡，记录 id / 字段 / 来源 / 定位 / 原文引文 / claim_scope。",
+      "agent": "Agent 语义",
+      "items": [
+        [
+          "输入",
+          "类型化 KU"
+        ],
+        [
+          "动作",
+          "建卡/证据 9 列"
+        ],
+        [
+          "产出",
+          "证据链卡片"
+        ]
+      ],
+      "count": 71
+    },
+    {
+      "step": 6,
+      "en": "RELATION GATE",
+      "name": "关系门禁",
+      "desc": "44 个受控谓词，domain/range 强制匹配；禁止 related_to 泛关联。",
+      "agent": "脚本机械",
+      "items": [
+        [
+          "输入",
+          "候选关系"
+        ],
+        [
+          "动作",
+          "谓词校验/端点匹配"
+        ],
+        [
+          "产出",
+          "有效关系"
+        ]
+      ],
+      "count": 81
+    },
+    {
+      "step": 7,
+      "en": "STATE DERIVATION",
+      "name": "状态派生",
+      "desc": "状态由证据派生而非手写；单源封顶 source_backed。",
+      "agent": "Agent 语义",
+      "items": [
+        [
+          "输入",
+          "证据链"
+        ],
+        [
+          "动作",
+          "状态派生/封顶"
+        ],
+        [
+          "产出",
+          "证据状态"
+        ]
+      ],
+      "count": 71
+    },
+    {
+      "step": 8,
+      "en": "STRUCTURE EMERGENCE",
+      "name": "结构涌现",
+      "desc": "多对多网状：KU→Topic→Theme→Dimension→Domain，层级重叠交叉。",
+      "agent": "Agent 语义",
+      "items": [
+        [
+          "输入",
+          "KU 集合"
+        ],
+        [
+          "动作",
+          "聚合/涌现"
+        ],
+        [
+          "产出",
+          "五层结构"
+        ]
+      ],
+      "count": 5
+    },
+    {
+      "step": 9,
+      "en": "ATLAS OUTPUT",
+      "name": "图谱输出",
+      "desc": "脚本做机械：校验、索引、统计、力导向布局，输出可交互图谱。",
+      "agent": "脚本机械",
+      "items": [
+        [
+          "输入",
+          "结构化 KU"
+        ],
+        [
+          "动作",
+          "校验/索引/统计"
+        ],
+        [
+          "产出",
+          "交互工作台"
+        ]
+      ],
+      "count": 1
+    }
+  ],
+  "workflow": {
+    "groups": [
+      "01 INPUT STATE · 输入状态",
+      "02 STATE BUS · 状态总线",
+      "03 INTERPRET · 解释",
+      "04 EXECUTE · 执行",
+      "05 RESULTS · 结果"
+    ],
+    "stages": [
+      "01 INPUT STATE",
+      "02 STATE BUS",
+      "03 INTERPRET",
+      "04 EXECUTE",
+      "05 RESULTS"
+    ],
+    "nodes": [
+      {
+        "id": "IN1",
+        "group": "01 INPUT STATE · 输入状态",
+        "en": "INPUT·docs",
+        "name": "来源文档",
+        "sub": 46,
+        "fields": [
+          [
+            "docs",
+            "46",
+            "文献 Markdown"
+          ],
+          [
+            "state",
+            "done",
+            "已登记"
+          ]
+        ]
+      },
+      {
+        "id": "IN2",
+        "group": "01 INPUT STATE · 输入状态",
+        "en": "INPUT·chunks",
+        "name": "文本分块",
+        "sub": 120,
+        "fields": [
+          [
+            "chunks",
+            "120",
+            "候选摘录"
+          ],
+          [
+            "state",
+            "done",
+            "已切分"
+          ]
+        ]
+      },
+      {
+        "id": "IN3",
+        "group": "01 INPUT STATE · 输入状态",
+        "en": "INPUT·text",
+        "name": "正文提取",
+        "sub": 46,
+        "fields": [
+          [
+            "text",
+            "46",
+            "可检索正文"
+          ],
+          [
+            "state",
+            "done",
+            "已转写"
+          ]
+        ]
+      },
+      {
+        "id": "IN4",
+        "group": "01 INPUT STATE · 输入状态",
+        "en": "INPUT·style",
+        "name": "风格采样",
+        "sub": 10,
+        "fields": [
+          [
+            "style",
+            "10",
+            "出现类型"
+          ],
+          [
+            "state",
+            "done",
+            "已归类"
+          ]
+        ]
+      },
+      {
+        "id": "IN5",
+        "group": "01 INPUT STATE · 输入状态",
+        "en": "INPUT·eisner",
+        "name": "证据索引",
+        "sub": 9,
+        "fields": [
+          [
+            "evidence",
+            "9",
+            "证据列"
+          ],
+          [
+            "state",
+            "done",
+            "已建索引"
+          ]
+        ]
+      },
+      {
+        "id": "IN6",
+        "group": "01 INPUT STATE · 输入状态",
+        "en": "INPUT·predicate",
+        "name": "谓词表",
+        "sub": 35,
+        "fields": [
+          [
+            "predicates",
+            "35",
+            "受控谓词"
+          ],
+          [
+            "state",
+            "done",
+            "已载入"
+          ]
+        ]
+      },
+      {
+        "id": "BUS",
+        "group": "02 STATE BUS · 状态总线",
+        "en": "STATE BUS",
+        "name": "状态总线",
+        "sub": 27,
+        "fields": [
+          [
+            "key",
+            "ku_id",
+            "主键"
+          ],
+          [
+            "value",
+            "current",
+            "当前值"
+          ],
+          [
+            "origin",
+            "agent",
+            "来源"
+          ],
+          [
+            "scope",
+            "source_backed",
+            "证据边界"
+          ]
+        ]
+      },
+      {
+        "id": "I1",
+        "group": "03 INTERPRET · 解释",
+        "en": "CLASSIFY INTENT",
+        "name": "意图识别",
+        "sub": 25,
+        "fields": [
+          [
+            "intent",
+            "knowledge_query",
+            "查询意图"
+          ],
+          [
+            "top_degree",
+            "20",
+            "最高度"
+          ],
+          [
+            "candidates",
+            "17",
+            "候选数"
+          ],
+          [
+            "state",
+            "idle/done",
+            "状态"
+          ]
+        ]
+      },
+      {
+        "id": "I2",
+        "group": "03 INTERPRET · 解释",
+        "en": "SELECT STRATEGY",
+        "name": "策略选择",
+        "sub": 14,
+        "fields": [
+          [
+            "strategy",
+            "typed_card",
+            "建卡策略"
+          ],
+          [
+            "gate",
+            "strict",
+            "准入门槛"
+          ],
+          [
+            "state",
+            "idle/done",
+            "状态"
+          ]
+        ]
+      },
+      {
+        "id": "I3",
+        "group": "03 INTERPRET · 解释",
+        "en": "GATHER EVIDENCE",
+        "name": "证据汇聚",
+        "sub": 7,
+        "fields": [
+          [
+            "source",
+            "md_file",
+            "来源文件"
+          ],
+          [
+            "locate",
+            "line/para",
+            "定位"
+          ],
+          [
+            "state",
+            "idle/done",
+            "状态"
+          ]
+        ]
+      },
+      {
+        "id": "I4",
+        "group": "03 INTERPRET · 解释",
+        "en": "PLAN EXECUTE",
+        "name": "执行规划",
+        "sub": 12,
+        "fields": [
+          [
+            "plan",
+            "9_layers",
+            "流水线"
+          ],
+          [
+            "steps",
+            "9",
+            "步骤数"
+          ],
+          [
+            "state",
+            "idle/done",
+            "状态"
+          ]
+        ]
+      },
+      {
+        "id": "I5",
+        "group": "03 INTERPRET · 解释",
+        "en": "LINK·CONTEXT",
+        "name": "语境链接",
+        "sub": 24,
+        "fields": [
+          [
+            "context",
+            "historical",
+            "历史语境"
+          ],
+          [
+            "link",
+            "predicate",
+            "谓词连接"
+          ],
+          [
+            "state",
+            "idle/done",
+            "状态"
+          ]
+        ]
+      },
+      {
+        "id": "E1",
+        "group": "04 EXECUTE · 执行",
+        "en": "EVIDENCE",
+        "name": "证据提取",
+        "sub": 25,
+        "fields": [
+          [
+            "extract_evidence",
+            "71",
+            "证据条目"
+          ],
+          [
+            "state",
+            "done",
+            "完成"
+          ]
+        ]
+      },
+      {
+        "id": "E2",
+        "group": "04 EXECUTE · 执行",
+        "en": "WRITE",
+        "name": "卡片写入",
+        "sub": 25,
+        "fields": [
+          [
+            "write_card",
+            "71",
+            "知识卡"
+          ],
+          [
+            "state",
+            "done",
+            "完成"
+          ]
+        ]
+      },
+      {
+        "id": "E3",
+        "group": "04 EXECUTE · 执行",
+        "en": "TOOLS",
+        "name": "工具调用",
+        "sub": 11,
+        "fields": [
+          [
+            "run_tools",
+            "11",
+            "机械工具"
+          ],
+          [
+            "state",
+            "idle",
+            "待执行"
+          ]
+        ]
+      },
+      {
+        "id": "E4",
+        "group": "04 EXECUTE · 执行",
+        "en": "GENERATE",
+        "name": "关系生成",
+        "sub": 5,
+        "fields": [
+          [
+            "generate_graph",
+            "81",
+            "关系边"
+          ],
+          [
+            "state",
+            "done",
+            "完成"
+          ]
+        ]
+      },
+      {
+        "id": "R1",
+        "group": "05 RESULTS · 结果",
+        "en": "OUTPUT·SUMMARY",
+        "name": "摘要输出",
+        "sub": 14,
+        "fields": [
+          [
+            "summary",
+            "71",
+            "知识元摘要"
+          ],
+          [
+            "state",
+            "pending",
+            "待生成"
+          ]
+        ]
+      },
+      {
+        "id": "R2",
+        "group": "05 RESULTS · 结果",
+        "en": "OUTPUT·ACTION",
+        "name": "动作输出",
+        "sub": 3,
+        "fields": [
+          [
+            "action",
+            "3",
+            "可执行动作"
+          ],
+          [
+            "state",
+            "pending",
+            "待生成"
+          ]
+        ]
+      },
+      {
+        "id": "R3",
+        "group": "05 RESULTS · 结果",
+        "en": "OUTPUT·REPORT",
+        "name": "报告输出",
+        "sub": 5,
+        "fields": [
+          [
+            "report",
+            "1",
+            "工作台"
+          ],
+          [
+            "state",
+            "pending",
+            "待生成"
+          ]
+        ]
+      },
+      {
+        "id": "R4",
+        "group": "05 RESULTS · 结果",
+        "en": "OUTPUT·RESEARCH",
+        "name": "研究输出",
+        "sub": 2,
+        "fields": [
+          [
+            "research",
+            "2",
+            "领域"
+          ],
+          [
+            "state",
+            "pending",
+            "待生成"
+          ]
+        ]
+      }
+    ],
+    "links": [
+      {
+        "source": "IN1",
+        "target": "BUS"
+      },
+      {
+        "source": "IN2",
+        "target": "BUS"
+      },
+      {
+        "source": "IN3",
+        "target": "BUS"
+      },
+      {
+        "source": "IN4",
+        "target": "BUS"
+      },
+      {
+        "source": "IN5",
+        "target": "BUS"
+      },
+      {
+        "source": "IN6",
+        "target": "BUS"
+      },
+      {
+        "source": "BUS",
+        "target": "I1"
+      },
+      {
+        "source": "BUS",
+        "target": "I2"
+      },
+      {
+        "source": "BUS",
+        "target": "I3"
+      },
+      {
+        "source": "BUS",
+        "target": "I4"
+      },
+      {
+        "source": "BUS",
+        "target": "I5"
+      },
+      {
+        "source": "I1",
+        "target": "E1"
+      },
+      {
+        "source": "I2",
+        "target": "E2"
+      },
+      {
+        "source": "I3",
+        "target": "E1"
+      },
+      {
+        "source": "I4",
+        "target": "E3"
+      },
+      {
+        "source": "I5",
+        "target": "E4"
+      },
+      {
+        "source": "I2",
+        "target": "E4"
+      },
+      {
+        "source": "I3",
+        "target": "E2"
+      },
+      {
+        "source": "E1",
+        "target": "R1"
+      },
+      {
+        "source": "E2",
+        "target": "R3"
+      },
+      {
+        "source": "E3",
+        "target": "R2"
+      },
+      {
+        "source": "E4",
+        "target": "R4"
+      },
+      {
+        "source": "E1",
+        "target": "R3"
+      },
+      {
+        "source": "E4",
+        "target": "R1"
+      }
+    ]
+  },
+  "method": {
+    "classification": [
+      "一词可定义 → 术语",
+      "多术语构成的思想 → 概念",
+      "可重复步骤 → 工序",
+      "一次性有时间 → 事件",
+      "集体／家族／机构／政治主体／文明／文化 → 地理／地点 → 景观物",
+      "可移动造物 → 作品",
+      "文本 → 出版物／档案",
+      "自然人 → 人物"
+    ],
+    "evidence": [
+      "证据 9 列：id / ku / 字段 / 来源 / 定位 / 原文引文 / claim_scope / 独立性组 / 访问日期",
+      "状态由证据派生，不手写；单源封顶 source_backed",
+      "源述 → 字段 → 取最高级",
+      "externally_verified 仅人工盖章"
+    ],
+    "relation": [
+      "35 个受控谓词，未列入不得使用",
+      "禁止 related_to / associated_with 泛关联",
+      "domain/range 强制匹配，不符不建",
+      "正式边必须双向证据；证据不足保持 pending"
+    ],
+    "quality": [
+      {
+        "name": "无效关系端点",
+        "value": 0,
+        "max": 81
+      },
+      {
+        "name": "无效关系谓词",
+        "value": 0,
+        "max": 35
+      },
+      {
+        "name": "缺证据知识元",
+        "value": 0,
+        "max": 71
+      },
+      {
+        "name": "状态越级",
+        "value": 0,
+        "max": 71
+      }
+    ]
+  },
+  "archive": [
+    {
+      "ts": "16:42:08",
+      "lv": "OK",
+      "layer": "09 图谱输出",
+      "msg": "工作台构建完成：71 KU / 81 REL / 46 SOURCES"
+    },
+    {
+      "ts": "16:41:55",
+      "lv": "OK",
+      "layer": "08 结构涌现",
+      "msg": "五层结构生成：2 DOMAIN / 6 DIMENSION / 8 THEME / 11 TOPIC"
+    },
+    {
+      "ts": "16:41:40",
+      "lv": "OK",
+      "layer": "07 状态派生",
+      "msg": "状态派生完成，单源封顶 source_backed"
+    },
+    {
+      "ts": "16:41:22",
+      "lv": "OK",
+      "layer": "06 关系门禁",
+      "msg": "关系校验通过：81 条有效关系，0 无效端点"
+    },
+    {
+      "ts": "16:40:58",
+      "lv": "WARN",
+      "layer": "05 建卡与证据",
+      "msg": "3 个知识元仅单源支持，状态保持 source_backed"
+    },
+    {
+      "ts": "16:40:31",
+      "lv": "OK",
+      "layer": "04 分类准入",
+      "msg": "按 15 类契约判定，本库出现 10 类"
+    },
+    {
+      "ts": "16:40:12",
+      "lv": "OK",
+      "layer": "03 阅读提取",
+      "msg": "通读 46 篇文献，摘录候选池 120 条"
+    },
+    {
+      "ts": "16:39:50",
+      "lv": "OK",
+      "layer": "02 转换检查",
+      "msg": "CAJ/PDF 内核识别完成，46 篇转写为 Markdown"
+    },
+    {
+      "ts": "16:39:33",
+      "lv": "OK",
+      "layer": "01 来源登记",
+      "msg": "登记 Qingyuan330/design 仓库 Markdown 来源"
+    }
+  ]
+}
